@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Franchise emlak ofisleri için 360° sanal tur | immoviewer Türkiye</title>
+<meta name="description" content="Ofisinizdeki tüm danışmanlar için 360° sanal tur: sahibinden.com, emlakjet, WhatsApp ve Instagram'da tek link, mülk sahibine ziyaret raporu. 15 gün ücretsiz deneyin.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0B1020">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Franchise emlak ofisleri için 360° sanal tur — immoviewer Türkiye">
+<meta property="og:description" content="Tüm danışmanlarınız, tüm portföyler 360° sanal turla. Ziyaret raporu, QR ve dijital yer gösterme formu her pakette. 15 gün ücretsiz.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<!-- ofis.immoviewer.tech — site/scripts/build-ofis.js ile üretildi (kaynak: site/public/ofis.html). Elle düzenlemeyin. -->
+<style>
+:root{--navy-900:#0B1020;--navy-800:#111831;--navy:#181F33;--navy-600:#232C47;--blue:#156CFB;--blue-600:#0F5BD9;--blue-300:#6FA8FF;--blue-100:#E7F0FF;--mint:#22C99A;--amber:#FFB547;--ink:#0E1424;--ink-2:#3B4459;--muted:#6B7488;--line:#E4E9F2;--bg-soft:#F4F7FC;--on-dark:#F3F6FC;--on-dark-2:rgba(243,246,252,.74);--on-dark-3:rgba(243,246,252,.5);--line-dark:rgba(243,246,252,.12);--wa:#25D366;--r:18px;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--blue)}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+p{margin:0}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.brand{text-transform:none}
+.nw{white-space:nowrap}
+.wrap{width:min(1160px,100% - 40px);margin:0 auto}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.dark .kicker{color:var(--blue-300)}
+.h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-top:10px}
+.lead{font-size:18px;color:var(--ink-2);margin-top:14px;max-width:680px}
+.dark .lead{color:var(--on-dark-2)}
+.sec{padding:clamp(64px,9vw,104px) 0}
+.soft{background:var(--bg-soft)}
+.dark{background:var(--navy-900);color:var(--on-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px var(--blue)}
+.btn-primary:hover{background:var(--blue-600)}
+.btn-ghost{background:transparent;color:inherit;border-color:currentColor}
+.dark .btn-ghost{border-color:rgba(243,246,252,.35)}
+.btn-ghost:hover{border-color:var(--blue-300)}
+.btn-wa{background:var(--wa);color:#06220F}
+.btn-wa:hover{background:#1EBE5A}
+.btn svg{width:20px;height:20px;flex:none}
+.btn[disabled]{opacity:.6;cursor:wait}
+.arrow{transition:transform .2s}
+.btn:hover .arrow{transform:translateX(3px)}
+:focus-visible{outline:2px solid var(--blue-300);outline-offset:3px}
+
+/* üst çubuk */
+.hdr{position:absolute;top:0;left:0;right:0;z-index:5}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--on-dark);text-decoration:none;font-weight:600;font-size:14px}
+.logo img{width:132px;height:auto}
+.logo span{padding-left:10px;border-left:1px solid var(--line-dark);color:var(--on-dark-2)}
+.hdr-cta{display:flex;gap:10px}
+.hdr .btn{min-height:42px;padding:0 18px;font-size:14px}
+
+/* giriş */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1000px 520px at 85% 10%,rgba(21,108,251,.28),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(34,201,154,.10),transparent 60%),var(--navy-900);color:var(--on-dark);padding:128px 0 76px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hdr,.hero{color:var(--on-dark)}
+.hero .kicker{color:var(--blue-300)}
+.hero .lead{color:var(--on-dark-2)}
+.hdr .btn-ghost,.hero .btn-ghost{color:var(--on-dark);border-color:rgba(243,246,252,.35)}
+.hero h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;margin-top:14px}
+.hero h1 em{color:var(--blue-300)}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);margin-top:20px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0;list-style:none;color:var(--on-dark-2);font-size:14.5px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts svg{width:16px;height:16px;color:var(--mint);flex:none}
+.stars{color:var(--amber);letter-spacing:1px}
+
+/* örnek rapor kartı */
+.report{background:#fff;color:var(--ink);border-radius:22px;padding:22px;box-shadow:0 40px 90px -30px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.06);max-width:470px;justify-self:end;width:100%}
+.rp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.rp-top b{display:block;font-size:17px}
+.rp-top small{color:var(--muted);font-size:13px}
+.tag{flex:none;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);background:var(--blue-100);padding:5px 10px;border-radius:999px}
+.rp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.rp-stats div{background:var(--bg-soft);border-radius:14px;padding:12px}
+.rp-stats strong{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.rp-stats span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+.rp-src{display:grid;gap:9px;margin:0;padding:0;list-style:none}
+.rp-src li{display:grid;grid-template-columns:110px 1fr 28px;align-items:center;gap:10px;font-size:13.5px}
+.rp-src i{display:block;height:9px;border-radius:9px;background:linear-gradient(90deg,var(--blue),var(--blue-300));width:var(--w)}
+.rp-src em{font-style:normal;font-weight:700;text-align:right}
+.rp-foot{display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
+.rp-foot svg{width:18px;height:18px;color:var(--mint);flex:none}
+
+/* sorunlar */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:19px;margin:14px 0 8px}
+.card p{color:var(--ink-2);font-size:15.5px}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--blue-100);color:var(--blue)}
+.ico svg{width:24px;height:24px}
+.pain .ico{background:#FFF1E6;color:#E5701A}
+
+/* çözüm adımları */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;counter-reset:st}
+.step{position:relative;background:var(--navy-800);border:1px solid var(--line-dark);border-radius:var(--r);padding:28px 26px}
+.step::before{counter-increment:st;content:counter(st);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800}
+.step h3{font-size:20px;margin:16px 0 8px}
+.step p{color:var(--on-dark-2);font-size:15.5px}
+.step p+p{margin-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.links a{color:var(--blue-300);font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+
+/* ofis avantajları */
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.fine{margin-top:22px;font-size:13.5px;color:var(--muted);max-width:820px}
+
+/* fiyat */
+.pricing{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:40px;align-items:start}
+.pr-main,.pr-side{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px}
+.pr-pkg{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pr-pkg b{font-size:44px;font-weight:800;letter-spacing:-.03em}
+.pr-pkg span{color:var(--muted)}
+.pkgs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.pkgs button{min-width:52px;min-height:42px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px var(--sans);cursor:pointer}
+.pkgs button:hover{border-color:var(--blue)}
+.pkgs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.hint{font-size:14px;color:var(--muted)}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.figs div{border-radius:16px;background:var(--bg-soft);padding:16px}
+.figs .main{background:var(--navy);color:var(--on-dark)}
+.figs small{display:block;font-size:13px;color:var(--muted)}
+.figs .main small,.figs .main span{color:var(--on-dark-2)}
+.figs strong{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;margin:4px 0 2px}
+.figs span{font-size:12.5px;color:var(--muted)}
+.inst{font-size:15px;color:var(--ink-2)}
+.pr-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.pr-side h3{font-size:18px}
+.check{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.check li{position:relative;padding-left:30px;font-size:15px;color:var(--ink-2)}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:19px;height:19px;border-radius:50%;background:var(--blue-100) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23156CFB' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.addon{margin-top:18px;padding:14px 16px;border-radius:14px;background:#FFF7E8;border:1px solid #FBE3B5;font-size:14.5px;color:#6B4A0E}
+.pr-note{margin-top:16px;font-size:13.5px;color:var(--muted)}
+
+/* formlar */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.split>*,.pricing>*,.hero .wrap>*{min-width:0}
+.box{background:#fff;color:var(--ink);border-radius:22px;padding:28px;box-shadow:0 30px 80px -40px rgba(11,16,32,.45);border:1px solid var(--line)}
+.dark .box{border-color:transparent}
+.form{display:grid;gap:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld input,.fld textarea,.fld select{width:100%;min-height:50px;padding:13px 15px;border-radius:12px;border:1px solid #CFD7E6;background:#fff;font:16px var(--sans);color:var(--ink)}
+.fld textarea{min-height:0;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(21,108,251,.18)}
+.fld.err input,.fld.err textarea{border-color:#E5484D}
+.fld .msg{font-size:13px;color:#C62F35;min-height:0}
+.fld .msg:empty{display:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-2);cursor:pointer}
+.consent input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--blue)}
+.consent.err{color:#C62F35}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.form-ok,.form-err{padding:14px 16px;border-radius:12px;font-size:15px}
+.form-ok{background:#E6F8F1;color:#0C6B4D}
+.form-err{background:#FDECEC;color:#A4262C}
+.form .btn{width:100%}
+.small{font-size:13px;color:var(--muted)}
+.small a{color:inherit}
+.bullets{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.bullets li{display:flex;gap:12px;align-items:flex-start}
+.bullets b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-size:14px}
+.bullets span{color:var(--ink-2)}
+.dark .bullets span{color:var(--on-dark-2)}
+
+/* demo ajandası */
+.book-step{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:0 0 10px}
+.book-step b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:thin}
+.days button{flex:none;width:66px;padding:8px 0;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:500 13px/1.25 var(--sans);cursor:pointer;text-align:center}
+.days button b{display:block;font-size:20px;font-weight:800}
+.days button small{display:block;color:var(--muted);font-size:12px}
+.days button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.days button[aria-pressed=true] small{color:rgba(255,255,255,.8)}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.times button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px var(--sans);cursor:pointer}
+.times button:hover{border-color:var(--blue);color:var(--blue)}
+.times small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.tz{margin-top:14px;font-size:13px;color:var(--muted)}
+.wait{color:var(--muted);font-size:14px}
+.picked{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:var(--blue-100);font-weight:600;color:var(--blue-600)}
+.linkbtn{border:0;background:none;color:var(--blue);font:600 14px var(--sans);cursor:pointer;text-decoration:underline;padding:0}
+.done{text-align:center;padding:12px 0}
+.done .ok{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:#E6F8F1;color:#0C6B4D;font-size:28px}
+.done h3{font-size:22px}
+.done p{color:var(--ink-2);margin-top:8px}
+.done .btn{margin-top:16px}
+
+/* WhatsApp bandı ve alt bilgi */
+.wa-band{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:linear-gradient(135deg,#0E2A1B,#0B1020 70%);border:1px solid rgba(37,211,102,.25);border-radius:26px;padding:clamp(26px,4vw,44px)}
+.wa-band h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+.wa-band p{color:var(--on-dark-2);margin-top:10px;max-width:560px}
+.wa-band .num{display:block;margin-top:12px;font-size:20px;font-weight:700;color:var(--on-dark)}
+.wa-band .btns{display:flex;gap:12px;flex-wrap:wrap}
+.foot{background:var(--navy-900);color:var(--on-dark-3);font-size:13.5px;padding:34px 0 96px;border-top:1px solid var(--line-dark)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+.foot a{color:var(--on-dark-2);text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.wa-float svg{width:30px;height:30px}
+
+@media (max-width:980px){
+  .hero .wrap,.pricing,.split{grid-template-columns:1fr}
+  .report{justify-self:start}
+  .cards3,.steps,.grid6{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:104px 0 56px}
+  .hdr .wrap{height:64px}
+  .logo span,.hdr-cta .btn-ghost{display:none}
+  .logo img{width:120px}
+  .hero-ctas .btn{width:100%}
+  .cards3,.steps,.grid6,.two,.figs{grid-template-columns:1fr}
+  .rp-stats strong{font-size:19px}
+  .rp-src li{grid-template-columns:96px 1fr 24px}
+  .pr-main,.pr-side,.box{padding:22px}
+  .pr-ctas .btn,.wa-band .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<style>#iv-consent{position:fixed;z-index:2147483647;left:16px;bottom:16px;width:min(440px,calc(100vw - 32px));box-sizing:border-box;padding:18px;border-radius:18px;background:#181F33;color:#F3F6FC;border:1px solid rgba(243,246,252,.14);box-shadow:0 30px 80px -20px rgba(0,0,0,.6);font:14px/1.55 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;text-align:start;visibility:visible!important}#iv-consent *{box-sizing:border-box}#iv-consent[dir=rtl]{left:auto;right:16px}#iv-consent p{margin:0 0 10px;font:inherit;color:inherit}#iv-consent .ivc-t{font-weight:700;font-size:15px}#iv-consent .ivc-p{color:rgba(243,246,252,.78)}#iv-consent a{color:#8DB8FF;text-decoration:underline}#iv-consent .ivc-set{display:grid;gap:8px;margin:2px 0 12px}#iv-consent [hidden]{display:none!important}#iv-consent .ivc-opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:rgba(243,246,252,.06);cursor:pointer;margin:0}#iv-consent .ivc-opt input{margin:3px 0 0;width:16px;height:16px;flex:none;accent-color:#156CFB}#iv-consent .ivc-opt b{display:block;font-weight:600}#iv-consent .ivc-opt small{display:block;color:rgba(243,246,252,.65);font-size:12.5px;line-height:1.45}#iv-consent .ivc-btns{display:flex;flex-wrap:wrap;gap:8px}#iv-consent button{flex:1 1 auto;min-height:42px;margin:0;padding:0 16px;border-radius:999px;border:1px solid rgba(243,246,252,.3);background:transparent;color:#F3F6FC;font-family:inherit;font-size:14px;font-weight:600;line-height:1;cursor:pointer}#iv-consent button[data-c=ok],#iv-consent button[data-c=no],#iv-consent button[data-c=save]{background:#F3F6FC;border-color:#F3F6FC;color:#0E1424}#iv-consent button:focus-visible{outline:2px solid #8DB8FF;outline-offset:2px}</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="https://www.immoviewer.tech/" target="_top" data-top aria-label="immoviewer Türkiye ana sayfa"><img src="/logo.svg" alt="immoviewer" width="132" height="21"><span>Türkiye</span></a>
+    <div class="hdr-cta">
+      <a class="btn btn-ghost" href="#demo">Demo</a>
+      <a class="btn btn-primary" href="#deneme">15 gün ücretsiz</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= GİRİŞ ================= -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Franchise emlak ofisleri için</span>
+      <h1>Ofisinizdeki tüm danışmanlar, tüm portföyler <em class="s">360° sanal turla</em></h1>
+      <p class="lead">Alıcı evi önce online gezsin, danışmanlarınıza gerçekten ilgilenen gelsin. Her turun ziyaret raporuyla mülk sahibine tahmin değil, somut veri sunun.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#deneme">15 gün ücretsiz deneyin <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#demo">15 dakikalık demo ayarlayın</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kredi kartı gerekmez</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tur başına günde yaklaşık 3 ₺ + KDV</li>
+        <li><span class="stars" aria-hidden="true">★★★★★</span>Google'da 5,0 · 114 yorum</li>
+      </ul>
+    </div>
+
+    <div class="report" role="img" aria-label="Örnek ziyaret raporu: son 7 günde 38 ziyaret, ortalama 4 dakika 12 saniye gezinti, 6 kişi iletişim bilgisini bıraktı; kaynaklar sahibinden.com 16, WhatsApp 11, emlakjet 7, Instagram 4.">
+      <div class="rp-top">
+        <div><b>Ziyaret raporu · 3+1 daire</b><small>Son 7 gün</small></div>
+        <span class="tag">Örnek görünüm</span>
+      </div>
+      <div class="rp-stats">
+        <div><strong>38</strong><span>ziyaret</span></div>
+        <div><strong>4:12</strong><span>ort. gezinti (dk)</span></div>
+        <div><strong>6</strong><span>kişi bilgisini bıraktı</span></div>
+      </div>
+      <ul class="rp-src">
+        <li><span>sahibinden.com</span><i style="--w:100%"></i><em>16</em></li>
+        <li><span>WhatsApp</span><i style="--w:69%"></i><em>11</em></li>
+        <li><span>emlakjet</span><i style="--w:44%"></i><em>7</em></li>
+        <li><span>Instagram</span><i style="--w:25%"></i><em>4</em></li>
+      </ul>
+      <div class="rp-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Danışmanınız bu tabloyla mülk sahibine ilanın ilgisini gösterir.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SORUN ================= -->
+<section class="sec soft pain" id="sorun">
+  <div class="wrap">
+    <span class="kicker">Tanıdık geliyor mu?</span>
+    <h2 class="h2">Ofiste en çok zaman kaybettiren <em class="s">üç şey</em></h2>
+    <div class="cards3">
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <h3>Boşa giden yer göstermeler</h3>
+        <p>Danışman trafikte bir saat harcıyor; alıcı kapıda “fotoğraflarda daha büyük görünüyordu” deyip vazgeçiyor.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v3M12 13h.01"/></svg></span>
+        <h3>“İlanıma neden kimse gelmiyor?”</h3>
+        <p>Mülk sahibi her hafta arıyor. Elinizde ilanın kaç kişiye ulaştığını gösteren veri yok; yetki görüşmeleri zorlaşıyor.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><circle cx="17.5" cy="6.5" r="3.5"/><path d="M14 21l3.5-6 3.5 6zM3 14h7v7H3z"/></svg></span>
+        <h3>Her danışman başka yöntemle</h3>
+        <p>Biri video çekiyor, biri yalnızca fotoğraf koyuyor. İlanlarınız ofis olarak tek bir standartta görünmüyor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ÇÖZÜM ================= -->
+<section class="sec dark" id="cozum">
+  <div class="wrap">
+    <span class="kicker">Çözüm</span>
+    <h2 class="h2">Her portföy için 360° sanal tur: <em class="s">çekin, paylaşın, ölçün</em></h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Çekin</h3>
+        <p>360° kamera ve telefonla her odadan tek çekim. 3+1 bir daire ortalama 15 dakikada çekilir; uygulama odaları birleştirip turu yayına alır.</p>
+      </div>
+      <div class="step">
+        <h3>Her yerde paylaşın</h3>
+        <p>Tek link sahibinden.com, emlakjet, WhatsApp, Instagram ve web sitenizde açılır.</p>
+        <p>sahibinden.com ve emlakjet'te sanal turlu ilanlar ayrı filtrede listelenir. Her tura QR kodlu görsel de gelir.</p>
+      </div>
+      <div class="step">
+        <h3>Ölçün</h3>
+        <p>Turu kim, ne zaman, hangi kaynaktan gelip kaç dakika gezdi; hepsi istatistik ekranında.</p>
+        <p>Danışmanınız mülk sahibine bu raporla somut veri sunar.</p>
+      </div>
+    </div>
+    <div class="links">
+      <a href="https://app.immoviewer.com/portal/tour/2976601" target="_blank" rel="noopener">Örnek bir turu gezin ↗</a>
+      <a href="https://app.immoviewer.com/portal/tour/3118696" target="_blank" rel="noopener">Kapalı tur örneği (yer gösterme formlu) ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFİS AVANTAJLARI ================= -->
+<section class="sec" id="ofis">
+  <div class="wrap">
+    <span class="kicker">Ofis olarak kazandıklarınız</span>
+    <h2 class="h2">Tek hesap, <em class="s">bütün ekip</em></h2>
+    <p class="lead">Turları danışmanlarınız çeker; ofis olarak standardı, markayı ve raporları siz yönetirsiniz.</p>
+    <div class="grid6">
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></svg></span>
+        <h3>Sınırsız danışman</h3>
+        <p>Fiyat danışman sayısına değil, aynı anda yayında olan tur sayısına göre. Tüm ekibinizi tek hesaba ekleyin.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>Ofis logosu ve rengi</h3>
+        <p>Her turda ofisinizin logosu ve tema rengi. İlanlarınız kimin çektiğinden bağımsız, aynı kurumsal görünümde.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span>
+        <h3>Mülk sahibine rapor</h3>
+        <p>Ziyaret sayısı, gezinti süresi ve kaynak dağılımı. Portföy toplantısında ve mülk sahibiyle görüşmede elinizde veri olur.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <h3>Dijital yer gösterme formu</h3>
+        <p>Kapalı turda ziyaretçi, turu açmadan önce iletişim bilgilerini bırakır ve ofisinizin formunu dijital olarak onaylar.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2M14 18h2v2M18 18h2v2"/></svg></span>
+        <h3>QR kodlu pazarlama görseli</h3>
+        <p>Vitrin, pano, asansör, broşür: önünden geçen herkes turu telefonundan açar.</p>
+      </div>
+      <div class="card">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span>
+        <h3>Satılanın yerine yenisi</h3>
+        <p>Satılan ya da kiralanan portföyün turunu yayından kaldırıp yerine yenisini açarsınız; paket, aynı anda yayındaki tur sayısıdır.</p>
+      </div>
+    </div>
+    <p class="fine">Yer gösterme formunun içeriği ve kullanımı ofisinizin sorumluluğundadır. <span class="brand">immoviewer</span> hukuki danışmanlık vermez; form metnini hukuk danışmanınızla hazırlamanızı öneririz.</p>
+  </div>
+</section>
+
+<!-- ================= FİYAT ================= -->
+<section class="sec soft" id="fiyat">
+  <div class="wrap">
+    <span class="kicker">Fiyatlar</span>
+    <h2 class="h2">Tur başına günde <em class="s">yaklaşık 3 ₺</em> + KDV</h2>
+    <p class="lead">Paketi, aynı anda yayında tutacağınız tur sayısına göre seçin. Paket büyüdükçe tur başı maliyet düşer; tüm özellikler her pakette.</p>
+    <div class="pricing">
+      <div class="pr-main">
+        <div class="pr-pkg"><span>immo |</span><b id="pCount">30</b><span>aktif sanal tur</span></div>
+        <div class="pkgs" id="pkgs" role="group" aria-label="Paket seçimi"></div>
+        <p class="hint">Örnek: 10 danışman × 3 portföy = 30 tur.</p>
+        <div class="figs">
+          <div><small>Aylık</small><strong id="pMonthly">1.499 ₺</strong><span>+ KDV</span></div>
+          <div class="main"><small>Yıllık ödeme</small><strong id="pYearly">21.585,60 ₺</strong><span>KDV dahil</span></div>
+          <div><small>Tur başına günde</small><strong id="pDaily">≈ 1,64 ₺</strong><span>+ KDV</span></div>
+        </div>
+        <p class="inst">Kredi kartına <b>9 aya varan taksit</b>. Yıllık peşin ödeme, faturanız otomatik <span class="nw">e-postanıza</span> gelir.</p>
+        <div class="pr-ctas">
+          <a class="btn btn-primary" href="#deneme">Önce 15 gün ücretsiz deneyin <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" id="buy" href="https://www.immoviewer.tech/fiyatlar?paket=30" target="_top" data-top>Bu paketi satın al</a>
+        </div>
+      </div>
+      <div class="pr-side">
+        <h3>Her pakette</h3>
+        <ul class="check">
+          <li>QR kod ve QR kodlu pazarlama görseli</li>
+          <li>İstatistik: ziyaretçi takibi ve giriş kaynağı raporu</li>
+          <li>Dijital yer gösterme formu (kapalı tur)</li>
+          <li>Sınırsız danışman ekleme</li>
+          <li>Ofis logosu ve tema rengi</li>
+          <li><span class="brand">immoviewer</span> uygulaması (iOS / Android)</li>
+          <li>sahibinden.com, emlakjet, web ve sosyal medya paylaşımı</li>
+        </ul>
+        <p class="addon"><b>Ücretli ek hizmet:</b> dollhouse (3B görünüm) ve kat planı çizimi pakete dahil değildir; isterseniz ayrıca fiyatlandırılır.</p>
+        <p class="pr-note">100'den fazla tur ya da birden çok şube için <a href="https://wa.me/905555548172?text=Merhaba%2C%20birden%20%C3%A7ok%20ofisimiz%20i%C3%A7in%20immoviewer%20teklifi%20almak%20istiyoruz." target="_blank" rel="noopener">WhatsApp'tan özel teklif</a> alın.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DENEME ================= -->
+<section class="sec dark" id="deneme">
+  <div class="wrap split">
+    <div>
+      <span class="kicker">Ücretsiz deneme</span>
+      <h2 class="h2">15 gün ücretsiz deneyin, <em class="s">ekiple birlikte</em></h2>
+      <p class="lead">Kredi kartı gerekmez. Hesabınızı açın, birkaç danışmanınızla ilk turları çekin, raporları kendiniz görün.</p>
+      <ul class="bullets">
+        <li><b>1</b><span>Formu doldurun; <span class="nw">e-postanıza</span> bir onay bağlantısı gelir.</span></li>
+        <li><b>2</b><span>Bağlantıya tıkladığınızda hesabınız açılır, giriş bilgileriniz <span class="nw">e-postanıza</span> gelir.</span></li>
+        <li><b>3</b><span>15 gün sonunda hesap kendiliğinden kapanır; dilerseniz paket seçip devam edersiniz.</span></li>
+      </ul>
+    </div>
+    <div class="box">
+      <form class="form" id="trialForm" novalidate>
+        <div class="two">
+          <div class="fld"><input name="firstName" placeholder="Ad*" autocomplete="given-name" aria-label="Ad" required><div class="msg"></div></div>
+          <div class="fld"><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad" required><div class="msg"></div></div>
+        </div>
+        <div class="fld"><input name="company" placeholder="Ofis adı" autocomplete="organization" aria-label="Ofis adı"><div class="msg"></div></div>
+        <div class="two">
+          <div class="fld"><input name="email" type="email" placeholder="E-posta*" autocomplete="email" aria-label="E-posta" required><div class="msg"></div></div>
+          <div class="fld"><input name="phone" type="tel" placeholder="Cep telefonu*" autocomplete="tel" aria-label="Cep telefonu" required><div class="msg"></div></div>
+        </div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent" data-consent="kvkk"><input type="checkbox" name="kvkk"><span>Kişisel verilerimin <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a> kapsamında işlenmesini onaylıyorum.</span></label>
+        <div id="trialMsg" aria-live="polite"></div>
+        <button class="btn btn-primary" type="submit">Test hesabımı oluştur <span class="arrow">→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEMO ================= -->
+<section class="sec" id="demo">
+  <div class="wrap split">
+    <div>
+      <span class="kicker">Canlı demo</span>
+      <h2 class="h2">15 dakikalık ekran paylaşımı, <em class="s">saatini siz seçin</em></h2>
+      <p class="lead">Google Meet'te ekranımızı paylaşıp ofisinizde nasıl kullanılacağını gösterelim: danışman ekleme, tur yayınlama, ziyaret raporu ve size uygun paket.</p>
+      <ul class="bullets">
+        <li><b>✓</b><span>Kurulum gerekmez; bilgisayardan ya da telefondan katılırsınız.</span></li>
+        <li><b>✓</b><span>Toplantı bağlantısı ve takvim daveti <span class="nw">e-postanıza</span> gelir.</span></li>
+      </ul>
+    </div>
+    <div class="box" id="bookBox">
+      <div id="bookPick">
+        <p class="book-step"><b>1</b>Gün seçin</p>
+        <div class="days" id="bookDays" aria-label="Gün seçin"><span class="wait">Uygun saatler yükleniyor…</span></div>
+        <p class="book-step"><b>2</b>Saat seçin</p>
+        <div class="times" id="bookTimes" aria-label="Saat seçin"></div>
+        <p class="tz">Saatler Türkiye saatidir (GMT+3) · 15 dakika · Google Meet</p>
+      </div>
+      <form class="form" id="bookForm" novalidate hidden>
+        <div class="picked"><span id="bookPicked"></span><button type="button" class="linkbtn" id="bookChange">Değiştir</button></div>
+        <div class="two">
+          <div class="fld"><input name="firstName" placeholder="Ad*" autocomplete="given-name" aria-label="Ad" required></div>
+          <div class="fld"><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad" required></div>
+        </div>
+        <div class="fld"><input name="company" placeholder="Ofis adı*" autocomplete="organization" aria-label="Ofis adı" required></div>
+        <div class="two">
+          <div class="fld"><input name="email" type="email" placeholder="E-posta*" autocomplete="email" aria-label="E-posta" required></div>
+          <div class="fld"><input name="phone" type="tel" placeholder="Telefon*" autocomplete="tel" aria-label="Telefon" required></div>
+        </div>
+        <div class="fld"><select name="team" aria-label="Ofisteki danışman sayısı"><option value="">Ofisinizde kaç danışman var? (isteğe bağlı)</option><option>1–5</option><option>6–15</option><option>16–30</option><option>31–60</option><option>60'tan fazla</option></select></div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div id="bookMsg" aria-live="polite"></div>
+        <button class="btn btn-primary" type="submit">Randevuyu onayla <span class="arrow">→</span></button>
+        <p class="small">Bilgileriniz yalnızca demo için kullanılır: <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a></p>
+      </form>
+      <div class="done" id="bookDone" hidden>
+        <span class="ok" aria-hidden="true">✓</span>
+        <h3>Randevunuz onaylandı</h3>
+        <p id="bookDoneWhen"></p>
+        <p>Google Meet bağlantısını ve takvim davetini <span class="nw">e-postanıza</span> gönderdik.</p>
+        <a class="btn btn-primary" id="bookMeet" href="#" target="_blank" rel="noopener">Google Meet bağlantısı <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHATSAPP ================= -->
+<section class="sec" id="whatsapp" style="padding-top:0">
+  <div class="wrap">
+    <div class="wa-band dark">
+      <div>
+        <h2>Hemen sormak isterseniz WhatsApp'tan yazın</h2>
+        <p>Paket, kamera ya da ofisinize uygun kurulum; sorularınızı mesai saatlerinde hemen yanıtlıyoruz.</p>
+        <a class="num" href="tel:+905555548172" dir="ltr">+90 555 554 81 72</a>
+      </div>
+      <div class="btns">
+        <a class="btn btn-wa" href="https://wa.me/905555548172?text=Merhaba%2C%20franchise%20ofisimiz%20i%C3%A7in%20immoviewer%20sanal%20tur%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>WhatsApp'ta yazın</a>
+        <a class="btn btn-ghost" href="tel:+905555548172">Arayın</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><span class="brand">immoviewer</span> Türkiye · Türkoğlu İnternet ve Yazılım San. Tic. Ltd. Şti.<br>Kızılırmak Mah., Ufuk Ünv. Cd. Next Level Loft Ofis No: 4/72-76, Kat: 27, 06510 Çankaya / Ankara</div>
+    <nav aria-label="Alt bağlantılar">
+      <a href="https://www.immoviewer.tech/" target="_top" data-top>Ana sayfa</a>
+      <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK</a>
+      <a href="https://www.immoviewer.tech/yasal?s=cerezler" target="_blank" rel="noopener">Çerez politikası</a>
+      <a href="#" data-cookie-settings>Çerez ayarları</a>
+      <a href="mailto:turkiye@immoviewer.tech">turkiye@immoviewer.tech</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/905555548172?text=Merhaba%2C%20franchise%20ofisimiz%20i%C3%A7in%20immoviewer%20sanal%20tur%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.8 3.5.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg></a>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  // API: Wix'te köprü (IV_API → /_functions/<ad>, aynı kaynak); bağımsız yayında build-ofis.js IV_API_BASE verir
+  var sameOrigin = !!window.IV_API;
+  var api = function (n) { return sameOrigin ? window.IV_API(n) : (window.IV_API_BASE || '/_functions/') + n; };
+  // Başka kaynağa JSON gönderirken ön kontrol (CORS preflight) olmasın diye düz metin; sunucu gövdeyi JSON okur
+  var post = function (n, data) {
+    return fetch(api(n), { method: 'POST', headers: { 'Content-Type': sameOrigin ? 'application/json' : 'text/plain;charset=UTF-8' }, body: JSON.stringify(data) });
+  };
+  var track = function (name, params) { try { if (window.IV_TRACK) window.IV_TRACK(name, params || {}); } catch (e) {} };
+  var HELP = 'Sorun sürerse WhatsApp\'tan yazın: +90 555 554 81 72';
+  var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var phoneOk = function (v) { var d = v.replace(/\D/g, ''); return /^\+?[\d\s().-]+$/.test(v.trim()) && d.length >= 10 && d.length <= 15; };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+
+  /* ---------- Paketler (canlı sitedeki fiyatlarla aynı: site/lib/packages.js) ---------- */
+  var PACKAGES = [[5, 449], [10, 699], [15, 899], [20, 1099], [25, 1299], [30, 1499], [35, 1699], [40, 1899], [50, 2099], [60, 2299], [70, 2499], [80, 2699], [90, 2899], [100, 3099]];
+  var tl = function (n, d) { return n.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d }); };
+  var pkgs = $('#pkgs');
+  pkgs.innerHTML = PACKAGES.map(function (p, i) { return '<button type="button" data-i="' + i + '" aria-pressed="false">' + p[0] + '</button>'; }).join('');
+  function setPkg(i) {
+    var p = PACKAGES[i], count = p[0], monthly = p[1];
+    [].forEach.call(pkgs.children, function (b, j) { b.setAttribute('aria-pressed', String(i === j)); });
+    $('#pCount').textContent = count;
+    $('#pMonthly').textContent = tl(monthly, 0) + ' ₺';
+    $('#pYearly').textContent = tl(Math.round(monthly * 12 * 1.2 * 100) / 100, 2) + ' ₺';
+    $('#pDaily').textContent = '≈ ' + tl(monthly * 12 / 365 / count, 2) + ' ₺';
+    $('#buy').href = 'https://www.immoviewer.tech/fiyatlar?paket=' + count;
+  }
+  pkgs.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setPkg(+b.getAttribute('data-i')); });
+  setPkg(5); // immo | 30
+
+  /* ---------- Alan hataları ---------- */
+  function fieldErr(form, name, text) {
+    var el = form.elements[name];
+    var fld = el && el.closest && el.closest('.fld');
+    if (fld) { fld.classList.toggle('err', !!text); var m = $('.msg', fld); if (m) m.textContent = text || ''; }
+    var c = form.querySelector('[data-consent="' + name + '"]');
+    if (c) c.classList.toggle('err', !!text);
+  }
+  function check(form, rules) {
+    var data = {}, first = null;
+    [].forEach.call(form.elements, function (el) { if (el.name) data[el.name] = el.type === 'checkbox' ? el.checked : el.value; });
+    Object.keys(rules).forEach(function (n) {
+      var msg = rules[n](data[n]);
+      fieldErr(form, n, msg);
+      if (msg && !first) first = n;
+    });
+    if (first) { var el = form.elements[first]; if (el && el.focus) el.focus(); return null; }
+    return data;
+  }
+  var need = function (label) { return function (v) { return String(v || '').trim().length < 2 ? label + ' gerekli' : ''; }; };
+  var mail = function (v) { return EMAIL.test(String(v || '').trim()) ? '' : 'Geçerli bir e-posta girin'; };
+  var tel = function (v) { return phoneOk(String(v || '')) ? '' : 'Geçerli bir telefon girin'; };
+
+  /* ---------- 15 günlük deneme ---------- */
+  var tf = $('#trialForm');
+  tf.addEventListener('input', function (e) { if (e.target.name) fieldErr(tf, e.target.name, ''); });
+  tf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = $('#trialMsg');
+    msg.innerHTML = '';
+    var data = check(tf, { firstName: need('Ad'), lastName: need('Soyad'), email: mail, phone: tel, kvkk: function (v) { return v ? '' : 'Onay gerekli'; } });
+    if (!data) return;
+    var btn = $('button[type=submit]', tf);
+    btn.disabled = true;
+    post('trial', {
+      firstName: data.firstName, lastName: data.lastName, email: data.email, phone: data.phone, company: data.company, website: data.website,
+      lang: 'tr', consentText: tf.kvkk.closest('label').textContent.trim(),
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (out) {
+        if (!res.ok) {
+          if (out.fields) Object.keys(out.fields).forEach(function (k) { fieldErr(tf, k, out.fields[k]); });
+          throw new Error(out.error || 'Talep gönderilemedi');
+        }
+        tf.reset();
+        msg.innerHTML = '<div class="form-ok">' + (out.status === 'exists'
+          ? 'Bu e-posta veya telefonla daha önce deneme talebinde bulunulmuş. E-postanızı kontrol edin ya da bize WhatsApp\'tan yazın.'
+          : 'Neredeyse tamam! E-postanıza gelen bağlantıya tıklayın; deneme hesabınız açılsın.') + '</div>';
+        if (out.status !== 'exists') track('sign_up', { method: 'trial', page: 'ofis' });
+      });
+    }).catch(function (err) {
+      msg.innerHTML = '<div class="form-err">' + esc(err.message || 'Talep gönderilemedi') + '. ' + HELP + '</div>';
+    }).then(function () { btn.disabled = false; });
+  });
+
+  /* ---------- Demo randevusu: 15 dk (Google Takvim; boş saatleri sunucu hesaplar) ---------- */
+  var SURE = 15;
+  var book = { days: [], day: null, slot: null, loading: false };
+  var ist = function (iso, o) { o = o || {}; o.timeZone = 'Europe/Istanbul'; return new Date(iso).toLocaleString('tr-TR', o); };
+  var localDiffers = new Date().getTimezoneOffset() !== -180;
+  var daysEl = $('#bookDays'), timesEl = $('#bookTimes'), bf = $('#bookForm');
+  var offline = function (text) {
+    $('#bookPick').innerHTML = '<p class="wait">' + text + '</p><p style="margin-top:14px"><a class="btn btn-wa" href="https://wa.me/905555548172?text=Merhaba%2C%2015%20dakikal%C4%B1k%20demo%20i%C3%A7in%20uygun%20bir%20saat%20ayarlamak%20istiyorum." target="_blank" rel="noopener">WhatsApp\'tan saat ayarlayın</a></p>';
+  };
+  function renderDays() {
+    daysEl.innerHTML = book.days.map(function (d, i) {
+      var iso = d.slots[0].start;
+      return '<button type="button" data-i="' + i + '" aria-pressed="' + (d === book.day) + '"><small>' + ist(iso, { weekday: 'short' }) + '</small><b>' + ist(iso, { day: 'numeric' }) + '</b><small>' + ist(iso, { month: 'short' }) + '</small></button>';
+    }).join('');
+  }
+  function renderTimes() {
+    timesEl.innerHTML = book.day ? book.day.slots.map(function (s, i) {
+      var yours = localDiffers ? '<small>sizde ' + new Date(s.start).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', hour12: false }) + '</small>' : '';
+      return '<button type="button" data-i="' + i + '">' + s.time + yours + '</button>';
+    }).join('') : '';
+  }
+  function pickDay(d) { book.day = d; renderDays(); renderTimes(); }
+  function loadSlots(keepDate) {
+    if (book.loading) return;
+    book.loading = true;
+    return fetch(api('demoSlots') + '?sure=' + SURE, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.configured) { offline('Çevrim içi ajanda şu an kapalı. WhatsApp\'tan yazın, saati birlikte belirleyelim.'); return; }
+      book.days = j.days || [];
+      if (!book.days.length) { daysEl.innerHTML = '<span class="wait">Önümüzdeki günlerde boş saat kalmadı.</span>'; timesEl.innerHTML = ''; return; }
+      pickDay(book.days.filter(function (d) { return d.date === keepDate; })[0] || book.days[0]);
+    }).catch(function () {
+      offline('Boş saatler yüklenemedi.');
+    }).then(function () { book.loading = false; });
+  }
+  daysEl.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) pickDay(book.days[+b.getAttribute('data-i')]); });
+  timesEl.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    book.slot = book.day.slots[+b.getAttribute('data-i')];
+    $('#bookPicked').textContent = ist(book.slot.start, { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + book.slot.time;
+    $('#bookPick').hidden = true;
+    bf.hidden = false;
+    bf.firstName.focus();
+  });
+  $('#bookChange').addEventListener('click', function () { bf.hidden = true; $('#bookPick').hidden = false; });
+  bf.addEventListener('input', function (e) { if (e.target.name) fieldErr(bf, e.target.name, ''); });
+  bf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = $('#bookMsg');
+    msg.innerHTML = '';
+    var data = check(bf, { firstName: need('Ad'), lastName: need('Soyad'), company: need('Ofis adı'), email: mail, phone: tel });
+    if (!data) { msg.innerHTML = '<div class="form-err">Lütfen işaretli alanları doldurun.</div>'; return; }
+    var btn = $('button[type=submit]', bf);
+    btn.disabled = true;
+    var note = ['Kaynak: ofis sayfası (franchise e-postası)'];
+    if (data.team) note.unshift('Danışman sayısı: ' + data.team);
+    post('demoBook', {
+      firstName: data.firstName, lastName: data.lastName, company: data.company, email: data.email, phone: data.phone,
+      message: note.join(' · '), website: data.website, start: book.slot.start, sure: SURE, lang: 'tr',
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (j) {
+        if (res.status === 409) {
+          msg.innerHTML = '<div class="form-err">Bu saat az önce doldu; lütfen başka bir saat seçin.</div>';
+          bf.hidden = true; $('#bookPick').hidden = false;
+          return loadSlots(book.day && book.day.date);
+        }
+        if (!res.ok || !j.ok) throw new Error('Randevu oluşturulamadı.');
+        bf.hidden = true;
+        $('#bookDoneWhen').textContent = ist(j.booking.start, { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + ist(j.booking.start, { hour: '2-digit', minute: '2-digit', hour12: false });
+        var meet = $('#bookMeet');
+        if (j.booking.meetLink) meet.href = j.booking.meetLink; else meet.hidden = true;
+        $('#bookDone').hidden = false;
+        track('generate_lead', { form: 'demo', page: 'ofis' });
+      });
+    }).catch(function (e) {
+      msg.innerHTML = '<div class="form-err">' + esc(e.message) + ' ' + HELP + '</div>';
+    }).then(function () { btn.disabled = false; });
+  });
+  // Boş saatler: demo bölümüne yaklaşınca ya da sayfa boşta kalınca (ilk görüntüyü yavaşlatmasın)
+  var started = false;
+  var start = function () { if (!started) { started = true; loadSlots(); } };
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en, o) { if (en[0].isIntersecting) { o.disconnect(); start(); } }, { rootMargin: '900px' }).observe($('#bookBox'));
+  window.addEventListener('load', function () { setTimeout(start, 2500); });
+  if (location.hash === '#demo') start();
+})();
+</script>
+<script>window.IV_API_BASE = "https://www.immoviewer.tech/_functions/";</script>
+<script>
+(function () {
+  // Yükleyicideki dil seçimi için (bu sayfa yalnızca Türkçe)
+  var PAGES = {};
+  function seg() { return ''; }
+  // ---- Çerez onayı ve ölçüm (KVKK: analitik ve reklam çerezleri yalnızca açık izinle) ----
+  // Kimlikler site/olcum.json'dan gelir; hiçbiri yoksa bildirim çıkmaz. Wix'in kendi çerez bildirimi bu tam ekran
+  // sitenin altında kalacağından bildirim burada çizilir. Etiketler (gtag.js, fbevents.js) izin verilince yüklenir;
+  // izin geri alınırsa çerezleri silinir ve sayfa yenilenir. Seçim 12 ay saklanır.
+  var TAGS = {"ga4":"G-ZNKBFM9EZM","ads":"AW-11405439496","meta":"1236375054600385","conv":{"generate_lead":"AW-11405439496/HHhOCMug97odEIjkxL4q","sign_up":"AW-11405439496/CaMCCMig97odEIjkxL4q","purchase":"AW-11405439496/9JonCMWg97odEIjkxL4q"}};
+  var hasA = !!TAGS.ga4, hasM = !!(TAGS.ads || TAGS.meta), CKEY = 'iv-consent';
+  var consent = null, loaded = {}, gtagOn = false, queue = [], seenPath = {};
+  try { consent = JSON.parse(localStorage.getItem(CKEY) || 'null'); } catch (err) {}
+  if (!consent || consent.v !== 1 || !(Date.now() - new Date(consent.t).getTime() < 365 * 864e5)) consent = null;
+  function addScript(src) { var s = document.createElement('script'); s.async = true; s.src = src; (document.head || document.documentElement).appendChild(s); }
+  function gState() { var a = consent && consent.analytics ? 'granted' : 'denied', m = consent && consent.ads ? 'granted' : 'denied'; return { analytics_storage: a, ad_storage: m, ad_user_data: m, ad_personalization: m }; }
+  function useGtag(id) {
+    if (!gtagOn) {
+      gtagOn = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', gState());
+      window.gtag('js', new Date());
+      addScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id));
+    }
+    window.gtag('config', id);
+  }
+  function useMeta(id) {
+    if (!window.fbq) {
+      var n = window.fbq = function () { if (n.callMethod) n.callMethod.apply(n, arguments); else n.queue.push(arguments); };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      addScript('https://connect.facebook.net/en_US/fbevents.js');
+    }
+    window.fbq('init', id);
+    window.fbq('track', 'PageView');
+  }
+  function startTags() {
+    if (!consent) return;
+    if (consent.analytics && TAGS.ga4 && !loaded.ga4) { loaded.ga4 = 1; useGtag(TAGS.ga4); }
+    if (consent.ads && TAGS.ads && !loaded.ads) { loaded.ads = 1; useGtag(TAGS.ads); }
+    if (consent.ads && TAGS.meta && !loaded.meta) { loaded.meta = 1; useMeta(TAGS.meta); }
+  }
+  // İzni olmayan kategorinin çerezleri silinir (geri alınca ve her açılışta: sayfa kapanırken yeniden yazılmış olabilir)
+  function wipeCookies() {
+    var base = location.hostname.replace(/^www\./, '');
+    var a = consent && consent.analytics, m = consent && consent.ads;
+    var re = a && m ? null : a ? /^(_gcl_|_fbp|_fbc)/ : m ? /^(_ga|_gid|_gat)/ : /^(_ga|_gid|_gat|_gcl_|_fbp|_fbc)/;
+    if (!re) return;
+    document.cookie.split(';').forEach(function (c) {
+      var k = c.split('=')[0].trim();
+      if (!re.test(k)) return;
+      ['', '; domain=' + location.hostname, '; domain=.' + base].forEach(function (d) { document.cookie = k + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d; });
+    });
+  }
+  // Dönüşüm olayları (GA4 adları) → GA4, Google Ads dönüşümü (olcum.json'da etiketi varsa), Meta standart olayı.
+  // Ziyaretçi henüz seçim yapmadıysa olay bekletilir; izin verirse gönderilir, reddederse atılır.
+  var META = { sign_up: 'CompleteRegistration', generate_lead: 'Lead', contact: 'Contact', begin_checkout: 'InitiateCheckout', purchase: 'Purchase', subscribe: 'Subscribe' };
+  function track(name, p) {
+    if (!hasA && !hasM) return;
+    if (!consent) { if (queue.length < 30) queue.push([name, p]); return; }
+    var params = {};
+    if (p && typeof p === 'object') Object.keys(p).slice(0, 12).forEach(function (k) {
+      var v = p[k];
+      if (/^[a-z_]{1,40}$/.test(k) && (typeof v === 'number' || typeof v === 'string')) params[k] = typeof v === 'string' ? v.slice(0, 100) : v;
+    });
+    var gt = gtagOn ? window.gtag : null;
+    try { if (gt) gt('event', name, params); } catch (err) {}
+    try {
+      if (gt && consent.ads && TAGS.ads && TAGS.conv[name]) gt('event', 'conversion', { send_to: TAGS.conv[name], value: params.value, currency: params.currency, transaction_id: params.transaction_id });
+    } catch (err) {}
+    try {
+      if (consent.ads && loaded.meta && META[name]) {
+        var data = params.value ? { value: params.value, currency: params.currency || 'TRY' } : {};
+        if (params.transaction_id) window.fbq('track', META[name], data, { eventID: String(params.transaction_id) });
+        else window.fbq('track', META[name], data);
+      }
+    } catch (err) {}
+  }
+  function save(a, m) {
+    var before = consent;
+    consent = { v: 1, analytics: !!(a && hasA), ads: !!(m && hasM), t: new Date().toISOString() };
+    try { localStorage.setItem(CKEY, JSON.stringify(consent)); } catch (err) {}
+    closeBanner();
+    var revoked = before && ((before.analytics && !consent.analytics) || (before.ads && !consent.ads));
+    if (revoked) {
+      try { if (gtagOn) window.gtag('consent', 'update', gState()); if (loaded.meta) window.fbq('consent', 'revoke'); } catch (err) {}
+      wipeCookies();
+      if (loaded.ga4 || loaded.ads || loaded.meta) { location.reload(); return; }
+    }
+    if (gtagOn) window.gtag('consent', 'update', gState());
+    startTags();
+    var q = queue; queue = [];
+    if (consent.analytics || consent.ads) q.forEach(function (x) { track(x[0], x[1]); });
+  }
+  var TXT = {
+    tr: ['Çerez tercihleriniz', 'Siteyi geliştirmek ve reklamlarımızın sonuçlarını ölçmek için, izin verirseniz analitik ve reklam çerezleri ({x}) kullanırız. Zorunlu çerezler her zaman açıktır.', 'Çerez politikası', 'Tümünü kabul et', 'Reddet', 'Ayarlar', 'Seçimi kaydet', 'Analitik çerezler', 'Ziyaret sayısı, trafik kaynağı ve form adımları (Google Analytics)', 'Reklam çerezleri', 'Reklam sonuçlarının ölçümü ve yeniden hedefleme ({y})', 'Siteyi geliştirmek için, izin verirseniz analitik çerezler ({x}) kullanırız. Zorunlu çerezler her zaman açıktır.'],
+    ru: ['Настройки cookie', 'С вашего согласия мы используем аналитические и рекламные cookie ({x}), чтобы улучшать сайт и оценивать результаты рекламы. Необходимые cookie включены всегда.', 'Политика cookie', 'Принять все', 'Отклонить', 'Настройки', 'Сохранить выбор', 'Аналитические cookie', 'Посещения, источники трафика и шаги форм (Google Analytics)', 'Рекламные cookie', 'Оценка рекламы и ретаргетинг ({y})', 'С вашего согласия мы используем аналитические cookie ({x}), чтобы улучшать сайт. Необходимые cookie включены всегда.'],
+    uk: ['Налаштування cookie', 'За вашою згодою ми використовуємо аналітичні та рекламні cookie ({x}), щоб покращувати сайт і оцінювати результати реклами. Необхідні cookie увімкнені завжди.', 'Політика cookie', 'Прийняти всі', 'Відхилити', 'Налаштування', 'Зберегти вибір', 'Аналітичні cookie', 'Відвідування, джерела трафіку та кроки форм (Google Analytics)', 'Рекламні cookie', 'Оцінка реклами та ретаргетинг ({y})', 'За вашою згодою ми використовуємо аналітичні cookie ({x}), щоб покращувати сайт. Необхідні cookie увімкнені завжди.'],
+    ar: ['تفضيلات ملفات الارتباط', 'بموافقتك نستخدم ملفات ارتباط تحليلية وإعلانية ({x}) لتحسين الموقع وقياس نتائج إعلاناتنا. ملفات الارتباط الضرورية مفعّلة دائماً.', 'سياسة ملفات الارتباط', 'قبول الكل', 'رفض', 'الإعدادات', 'حفظ الاختيار', 'ملفات الارتباط التحليلية', 'عدد الزيارات ومصادر الزيارات وخطوات النماذج (Google Analytics)', 'ملفات الارتباط الإعلانية', 'قياس نتائج الإعلانات وإعادة الاستهداف ({y})', 'بموافقتك نستخدم ملفات ارتباط تحليلية ({x}) لتحسين الموقع. ملفات الارتباط الضرورية مفعّلة دائماً.']
+  };
+  var bannerWanted = false;
+  function closeBanner() { bannerWanted = false; var b = document.getElementById('iv-consent'); if (b) b.remove(); }
+  function openBanner(details) {
+    if (!hasA && !hasM) return;
+    bannerWanted = true;
+    var old = document.getElementById('iv-consent');
+    if (old) old.remove();
+    var lang = { ru: 'ru', uk: 'uk', ar: 'ar' }[PAGES[seg(0)]] || 'tr', t = TXT[lang];
+    var adNames = [TAGS.ads ? 'Google Ads' : '', TAGS.meta ? 'Meta' : ''].filter(Boolean).join(', ');
+    var allNames = [hasA ? 'Google Analytics' : '', adNames].filter(Boolean).join(', ');
+    var intro = (hasM ? t[1] : t[11]).replace('{x}', allNames), adHelp = t[10].replace('{y}', adNames);
+    var b = document.createElement('div');
+    b.id = 'iv-consent';
+    b.setAttribute('role', 'region');
+    b.setAttribute('aria-label', t[0]);
+    b.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    b.setAttribute('lang', lang);
+    var row = function (key, on, title, help) { return '<label class="ivc-opt"><input type="checkbox" data-k="' + key + '"' + (on ? ' checked' : '') + '><span><b>' + title + '</b><small>' + help + '</small></span></label>'; };
+    b.innerHTML = '<p class="ivc-t">' + t[0] + '</p><p class="ivc-p">' + intro + ' <a href="https://www.immoviewer.tech/yasal?s=cerezler" target="_blank" rel="noopener">' + t[2] + '</a></p>' +
+      '<div class="ivc-set"' + (details ? '' : ' hidden') + '>' + (hasA ? row('a', consent && consent.analytics, t[7], t[8]) : '') + (hasM ? row('m', consent && consent.ads, t[9], adHelp) : '') + '</div>' +
+      '<div class="ivc-btns"><button type="button" data-c="no">' + t[4] + '</button><button type="button" data-c="set"' + (details ? ' hidden' : '') + '>' + t[5] + '</button><button type="button" data-c="save"' + (details ? '' : ' hidden') + '>' + t[6] + '</button><button type="button" data-c="ok">' + t[3] + '</button></div>';
+    b.addEventListener('click', function (e) {
+      var c = e.target.closest && e.target.closest('button[data-c]');
+      if (!c) return;
+      var k = c.getAttribute('data-c');
+      if (k === 'ok') save(true, true);
+      else if (k === 'no') save(false, false);
+      else if (k === 'set') { b.querySelector('.ivc-set').hidden = false; c.hidden = true; b.querySelector('[data-c=save]').hidden = false; }
+      else if (k === 'save') { var ia = b.querySelector('[data-k=a]'), im = b.querySelector('[data-k=m]'); save(ia && ia.checked, im && im.checked); }
+    });
+    (document.body || document.documentElement).appendChild(b);
+  }
+  if (consent) wipeCookies();
+  startTags();
+  if (!consent) openBanner(false);
+  // Sayfadaki dönüşüm olayları (sign_up, generate_lead) ve iletişim tıklamaları
+  window.IV_TRACK = track;
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('a[href]');
+    if (!el) return;
+    if (el.hasAttribute('data-cookie-settings')) { e.preventDefault(); openBanner(true); return; }
+    var h = el.getAttribute('href');
+    if (/^https:\/\/wa\.me\//.test(h)) track('contact', { method: 'whatsapp', page: 'ofis' });
+    else if (/^tel:/.test(h)) track('contact', { method: 'phone', page: 'ofis' });
+    else if (/^mailto:/.test(h)) track('contact', { method: 'email', page: 'ofis' });
+  }, true);
+})();
+</script>
+</body>
+</html>
