@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ücretsiz yer gösterme formu şablonu (Word + PDF) | immoviewer Türkiye</title>
+<meta name="description" content="Emlak ofisleri için hazır yer gösterme formu şablonu: Word'de düzenlenebilir, PDF olarak yazdırılabilir. Ofis, ziyaretçi, gösterilen portföyler ve imza alanları tek sayfada. Ücretsiz indirin.">
+<link rel="canonical" href="https://ofis.immoviewer.tech/yer-gosterme-formu/">
+<meta name="theme-color" content="#0B1020">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Ücretsiz yer gösterme formu şablonu (Word + PDF)">
+<meta property="og:description" content="Emlak ofisleri için düzenlenebilir yer gösterme formu: ofis, ziyaretçi, 5 portföy ve imza alanları tek sayfada. Ücretsiz.">
+<meta property="og:url" content="https://ofis.immoviewer.tech/yer-gosterme-formu/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<!-- ofis.immoviewer.tech/yer-gosterme-formu/ — site/scripts/build-ofis.js ile üretildi (kaynak: site/public/yer-gosterme-formu.html). Elle düzenlemeyin. -->
+<style>
+:root{--navy-900:#0B1020;--navy-800:#111831;--navy:#181F33;--blue:#156CFB;--blue-600:#0F5BD9;--blue-300:#6FA8FF;--blue-100:#E7F0FF;--mint:#22C99A;--amber:#FFB547;--ink:#0E1424;--ink-2:#3B4459;--muted:#6B7488;--line:#E4E9F2;--bg-soft:#F4F7FC;--on-dark:#F3F6FC;--on-dark-2:rgba(243,246,252,.74);--on-dark-3:rgba(243,246,252,.5);--line-dark:rgba(243,246,252,.12);--wa:#25D366;--r:18px;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--blue)}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+p{margin:0}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.brand{text-transform:none}
+.nw{white-space:nowrap}
+.wrap{width:min(1160px,100% - 40px);margin:0 auto}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-top:10px}
+.lead{font-size:18px;color:var(--ink-2);margin-top:14px;max-width:680px}
+.sec{padding:clamp(56px,8vw,92px) 0}
+.soft{background:var(--bg-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px var(--blue)}
+.btn-primary:hover{background:var(--blue-600)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:#CFD7E6}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn svg{width:20px;height:20px;flex:none}
+.arrow{transition:transform .2s}
+.btn:hover .arrow{transform:translateX(3px)}
+:focus-visible{outline:2px solid var(--blue-300);outline-offset:3px}
+
+/* üst çubuk: menü yok */
+.hdr{position:absolute;top:0;left:0;right:0;z-index:5}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--on-dark);font-weight:600;font-size:14px}
+.logo img{width:128px;height:auto}
+.logo span{padding-left:10px;border-left:1px solid var(--line-dark);color:var(--on-dark-2)}
+.hdr .tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);border:1px solid rgba(34,201,154,.4);border-radius:999px;padding:6px 12px}
+
+/* giriş: solda ne alacağı, sağda form */
+.hero{position:relative;background:radial-gradient(900px 480px at 90% 0%,rgba(21,108,251,.28),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(34,201,154,.10),transparent 60%),var(--navy-900);color:var(--on-dark);padding:116px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"copy form" "list form";gap:10px 56px;align-items:start}
+.copy{grid-area:copy}
+.list{grid-area:list}
+.formcol{grid-area:form}
+.hero-grid>*{min-width:0} /* gün şeridi (yatay kaydırma) sütunu genişletmesin */
+.hero .kicker{color:var(--blue-300)}
+.hero h1{font-size:clamp(32px,4.8vw,54px);font-weight:800;margin-top:14px}
+.hero h1 em{color:var(--blue-300)}
+.hero .lead{color:var(--on-dark-2);font-size:clamp(17px,1.5vw,19px);margin-top:18px}
+.gets{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.gets li{display:flex;gap:12px;align-items:flex-start;color:var(--on-dark-2);font-size:15.5px}
+.gets svg{width:20px;height:20px;color:var(--mint);flex:none;margin-top:2px}
+.gets b{color:var(--on-dark)}
+.proof{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14.5px;color:var(--on-dark-2)}
+.stars{color:var(--amber);letter-spacing:1px}
+
+/* form kutusu */
+.box{background:#fff;color:var(--ink);border-radius:22px;padding:28px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06)}
+.box h2{font-size:22px}
+.box .sub{color:var(--muted);font-size:14.5px;margin:6px 0 18px}
+.form{display:grid;gap:12px}
+.fld input,.fld select{width:100%;min-height:50px;padding:13px 15px;border-radius:12px;border:1px solid #CFD7E6;background:#fff;font:16px var(--sans);color:var(--ink)}
+.fld select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7488' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 14px center/18px no-repeat;padding-right:40px}
+.fld select:invalid{color:var(--muted)}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(21,108,251,.18)}
+.fld.err input,.fld.err select{border-color:#E5484D}
+.fld .msg{font-size:13px;color:#C62F35}
+.fld .msg:empty{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:var(--ink-2);cursor:pointer}
+.consent input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:var(--blue)}
+.consent.err{color:#C62F35}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.form .btn,.done .btn{width:100%;white-space:normal;text-align:center;line-height:1.25;padding-top:12px;padding-bottom:12px}
+.small{font-size:13px;color:var(--muted);text-align:center}
+.small a{color:inherit}
+.form-err,.form-ok{padding:12px 14px;border-radius:12px;font-size:14.5px}
+.form-err{background:#FDECEC;color:#A4262C}
+.form-ok{background:#E6F8F1;color:#0C6B4D}
+
+/* teşekkür adımı */
+.done .ok{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#E6F8F1;color:#0C6B4D;font-size:26px;margin-bottom:12px}
+.done h2{font-size:24px}
+.done .dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 10px}
+.done .note{font-size:14px;color:var(--muted)}
+.task{margin:18px 0;padding:14px 16px;border-radius:14px;background:#FFF7E8;border:1px solid #FBE3B5;font-size:14.5px;color:#6B4A0E}
+.next{border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
+.next h3{font-size:18px}
+.next p{color:var(--ink-2);font-size:14.5px;margin:6px 0 14px}
+.switch{display:block;margin-top:12px;text-align:center;font-size:14px}
+.linkbtn{border:0;background:none;color:var(--blue);font:600 14px var(--sans);cursor:pointer;text-decoration:underline;padding:0}
+.book-step{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin:0 0 10px}
+.book-step b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px;scrollbar-width:thin}
+.days button{flex:none;width:62px;padding:7px 0;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:500 13px/1.25 var(--sans);cursor:pointer;text-align:center}
+.days button b{display:block;font-size:19px;font-weight:800}
+.days button small{display:block;color:var(--muted);font-size:12px}
+.days button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.days button[aria-pressed=true] small{color:rgba(255,255,255,.8)}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
+.times button{min-height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px var(--sans);cursor:pointer}
+.times button:hover{border-color:var(--blue);color:var(--blue)}
+.wait{color:var(--muted);font-size:14px}
+.picked{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;background:var(--blue-100);font-weight:600;color:var(--blue-600);font-size:14.5px}
+
+/* şablon önizlemesi */
+.paper-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.paper{background:#fff;border-radius:6px;box-shadow:0 30px 70px -30px rgba(11,16,32,.45),0 0 0 1px var(--line);padding:22px 22px 18px;font-size:10.5px;color:var(--ink-2);transform:rotate(-1.5deg);max-width:440px}
+.pp-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.pp-logo{border:1px dashed #B8C2D6;border-radius:4px;color:#8A93A6;font-size:9px;padding:10px 14px}
+.pp-top b{font-size:15px;color:var(--navy);letter-spacing:.02em}
+.pp-h{font-weight:700;color:var(--navy);font-size:11px;margin:9px 0 4px}
+.pp-row{display:grid;grid-template-columns:38% 62%;border:1px solid #B8C2D6;border-top:0}
+.pp-row:first-of-type{border-top:1px solid #B8C2D6}
+.pp-row span{background:var(--bg-soft);padding:4px 6px;border-right:1px solid #B8C2D6}
+.pp-row i{display:block}
+.pp-tbl{display:grid;grid-template-columns:7% 31% 14% 14% 14% 20%;border:1px solid #B8C2D6;border-right:0;border-bottom:0}
+.pp-tbl span{border-right:1px solid #B8C2D6;border-bottom:1px solid #B8C2D6;height:16px;font-size:8.5px;padding:2px 3px;overflow:hidden;white-space:nowrap}
+.pp-tbl .th{background:var(--blue-100);font-weight:700;color:var(--navy)}
+.pp-tbl .hl{background:#E6F8F1;color:#0C6B4D;font-weight:700;text-align:center}
+.pp-sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pp-sign div{border:1px solid #B8C2D6;padding:6px;height:44px;font-weight:700;color:var(--navy)}
+.feat{display:grid;gap:18px;margin-top:26px}
+.feat div{display:flex;gap:14px}
+.feat .n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue-100);color:var(--blue);font-weight:800}
+.feat h3{font-size:17px;margin-bottom:4px}
+.feat p{color:var(--ink-2);font-size:15px}
+
+/* kâğıttan dijitale + sss */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-size:18px;margin:0 0 8px}
+.card p{color:var(--ink-2);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:24px}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.faq{margin-top:28px;display:grid;gap:10px;max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--blue);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--ink-2);margin-top:10px;font-size:15px}
+.cta-end{text-align:center}
+.cta-end .btn{margin-top:22px}
+.fine{margin-top:16px;font-size:13px;color:var(--muted)}
+.foot{background:var(--navy-900);color:var(--on-dark-3);font-size:13px;padding:28px 0 40px;border-top:1px solid var(--line-dark)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot a{color:var(--on-dark-2);text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 16px}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "form" "list"}
+  .paper-wrap{grid-template-columns:1fr}
+  .paper{margin:0 auto}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:92px 0 52px}
+  .hdr .wrap{height:62px}
+  .logo span{display:none}
+  .logo img{width:116px}
+  .box{padding:22px}
+  .two,.done .dl{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<style>#iv-consent{position:fixed;z-index:2147483647;left:16px;bottom:16px;width:min(440px,calc(100vw - 32px));box-sizing:border-box;padding:18px;border-radius:18px;background:#181F33;color:#F3F6FC;border:1px solid rgba(243,246,252,.14);box-shadow:0 30px 80px -20px rgba(0,0,0,.6);font:14px/1.55 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;text-align:start;visibility:visible!important}#iv-consent *{box-sizing:border-box}#iv-consent[dir=rtl]{left:auto;right:16px}#iv-consent p{margin:0 0 10px;font:inherit;color:inherit}#iv-consent .ivc-t{font-weight:700;font-size:15px}#iv-consent .ivc-p{color:rgba(243,246,252,.78)}#iv-consent a{color:#8DB8FF;text-decoration:underline}#iv-consent .ivc-set{display:grid;gap:8px;margin:2px 0 12px}#iv-consent [hidden]{display:none!important}#iv-consent .ivc-opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:rgba(243,246,252,.06);cursor:pointer;margin:0}#iv-consent .ivc-opt input{margin:3px 0 0;width:16px;height:16px;flex:none;accent-color:#156CFB}#iv-consent .ivc-opt b{display:block;font-weight:600}#iv-consent .ivc-opt small{display:block;color:rgba(243,246,252,.65);font-size:12.5px;line-height:1.45}#iv-consent .ivc-btns{display:flex;flex-wrap:wrap;gap:8px}#iv-consent button{flex:1 1 auto;min-height:42px;margin:0;padding:0 16px;border-radius:999px;border:1px solid rgba(243,246,252,.3);background:transparent;color:#F3F6FC;font-family:inherit;font-size:14px;font-weight:600;line-height:1;cursor:pointer}#iv-consent button[data-c=ok],#iv-consent button[data-c=no],#iv-consent button[data-c=save]{background:#F3F6FC;border-color:#F3F6FC;color:#0E1424}#iv-consent button:focus-visible{outline:2px solid #8DB8FF;outline-offset:2px}</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <span class="logo"><img src="/logo.svg" alt="immoviewer" width="128" height="20"><span>Türkiye</span></span>
+    <span class="tag">Ücretsiz şablon</span>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <span class="kicker">Emlak ofisleri için · Word + PDF</span>
+      <h1>Yer gösterme formu şablonu, <em class="s">ücretsiz indirin</em></h1>
+      <p class="lead">Ofisinize hazır, düzenlenebilir tek sayfalık form: ofis ve danışman bilgisi, ziyaretçi, gösterilen portföyler ve imza alanları. Logonuzu ekleyin, bugün kullanmaya başlayın.</p>
+    </div>
+
+    <div class="formcol" id="form">
+      <div class="box" id="guideBox">
+        <form class="form" id="guideForm" novalidate>
+          <div>
+            <h2>Şablonu hemen indirin</h2>
+            <p class="sub">Bilgilerinizi girin; indirme bağlantıları açılsın ve bir kopyası <span class="nw">e-postanıza</span> gelsin.</p>
+          </div>
+          <div class="fld"><input name="name" placeholder="Ad soyad*" autocomplete="name" aria-label="Ad soyad" required><div class="msg"></div></div>
+          <div class="fld"><input name="email" type="email" placeholder="E-posta*" autocomplete="email" aria-label="E-posta" required><div class="msg"></div></div>
+          <div class="fld"><input name="phone" type="tel" placeholder="Cep telefonu (isteğe bağlı)" autocomplete="tel" aria-label="Cep telefonu (isteğe bağlı)"><div class="msg"></div></div>
+          <div class="two">
+            <div class="fld"><select name="portfolio" aria-label="Aktif portföy sayınız" required>
+              <option value="" selected disabled>Aktif portföy sayınız*</option>
+              <option value="1-5">1–5 portföy</option><option value="6-15">6–15 portföy</option><option value="16-40">16–40 portföy</option><option value="40+">40'tan fazla</option>
+            </select><div class="msg"></div></div>
+            <div class="fld"><select name="camera" aria-label="360° kameranız var mı?" required>
+              <option value="" selected disabled>360° kameranız var mı?*</option>
+              <option value="var">Evet, var</option><option value="yok">Hayır, yok</option><option value="dusunuyorum">Almayı düşünüyorum</option>
+            </select><div class="msg"></div></div>
+          </div>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent" data-consent="kvkk"><input type="checkbox" name="kvkk"><span>Kişisel verilerimin <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a> kapsamında işlenmesini onaylıyorum.*</span></label>
+          <label class="consent"><input type="checkbox" name="marketing"><span>Yer gösterme ve sanal tur üzerine kısa ipuçları içeren tanıtım <span class="nw">e-postaları</span> (4 <span class="nw">e-posta</span>) almak istiyorum; dilediğim an tek tıkla çıkabilirim. (İsteğe bağlı)</span></label>
+          <div id="guideMsg" aria-live="polite"></div>
+          <button class="btn btn-primary" type="submit">Şablonu ücretsiz indir <span class="arrow">→</span></button>
+          <p class="small">Word + PDF · Kredi kartı yok · Bilgileriniz üçüncü kişilerle paylaşılmaz.</p>
+        </form>
+
+        <div class="done" id="guideDone" hidden>
+          <span class="ok" aria-hidden="true">✓</span>
+          <h2>Şablonunuz hazır</h2>
+          <div class="dl">
+            <a class="btn btn-primary" id="dlDocx" href="yer-gosterme-formu.docx" download>Word (.docx) <span class="arrow">↓</span></a>
+            <a class="btn btn-ghost" id="dlPdf" href="yer-gosterme-formu.pdf" download>PDF <span class="arrow">↓</span></a>
+          </div>
+          <p class="note">Bir kopyasını <span class="nw">e-postanıza</span> da gönderdik. Gelen kutunuzda yoksa “Tanıtımlar” ya da “Spam” klasörüne bakın.</p>
+          <div class="task"><b>Bu haftanın küçük görevi:</b> yaptığınız her yer göstermeyi forma yazın ve “Önce sanal turla gezdi mi?” sütununu işaretleyin. Hafta sonunda kaçının boşa gittiğini göreceksiniz.</div>
+
+          <!-- Sonraki adım: kamerası olana deneme, olmayana demo (diğeri bağlantıyla açılır) -->
+          <div class="next" id="nextTrial" hidden>
+            <h3>Kameranız hazır: 15 gün ücretsiz deneyin</h3>
+            <p>Bir portföyünüzü 360° sanal tura çevirin, linki sahibinden.com ve WhatsApp'ta paylaşın, kimin ne kadar gezdiğini raporda görün. Kredi kartı gerekmez.</p>
+            <form class="form" id="trialForm" novalidate>
+              <div class="fld" data-need="lastName" hidden><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad"><div class="msg"></div></div>
+              <div class="fld" data-need="phone" hidden><input name="phone" type="tel" placeholder="Cep telefonu*" autocomplete="tel" aria-label="Cep telefonu"><div class="msg"></div></div>
+              <div id="trialMsg" aria-live="polite"></div>
+              <button class="btn btn-primary" type="submit">15 günlük test hesabımı oluştur <span class="arrow">→</span></button>
+            </form>
+            <span class="switch">Önce görmek mi istersiniz? <button type="button" class="linkbtn" data-show="nextDemo">15 dakikalık demo ayarlayın</button></span>
+          </div>
+
+          <div class="next" id="nextDemo" hidden>
+            <h3>15 dakikada gösterelim: kamera seçimi dahil</h3>
+            <p>Google Meet'te ekranımızı paylaşıp bir turun nasıl çekildiğini, paylaşıldığını ve ziyaret raporunu gösterelim; size uygun kamerayı ve paketi birlikte seçelim.</p>
+            <div id="bookPick">
+              <p class="book-step"><b>1</b>Gün seçin</p>
+              <div class="days" id="bookDays"><span class="wait">Uygun saatler yükleniyor…</span></div>
+              <p class="book-step"><b>2</b>Saat seçin</p>
+              <div class="times" id="bookTimes"></div>
+            </div>
+            <form class="form" id="bookForm" novalidate hidden>
+              <div class="picked"><span id="bookPicked"></span><button type="button" class="linkbtn" id="bookChange">Değiştir</button></div>
+              <div class="fld"><input name="company" placeholder="Ofis adı*" autocomplete="organization" aria-label="Ofis adı"><div class="msg"></div></div>
+              <div class="fld" data-need="lastName" hidden><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad"><div class="msg"></div></div>
+              <div class="fld" data-need="phone" hidden><input name="phone" type="tel" placeholder="Telefon*" autocomplete="tel" aria-label="Telefon"><div class="msg"></div></div>
+              <div id="bookMsg" aria-live="polite"></div>
+              <button class="btn btn-primary" type="submit">Randevuyu onayla <span class="arrow">→</span></button>
+            </form>
+            <div id="bookDone" hidden>
+              <div class="form-ok"><b>Randevunuz onaylandı:</b> <span id="bookDoneWhen"></span>. Google Meet bağlantısı ve takvim daveti <span class="nw">e-postanıza</span> geldi.</div>
+            </div>
+            <span class="switch" id="toTrial">Kameranız var mı? <button type="button" class="linkbtn" data-show="nextTrial">Doğrudan 15 gün ücretsiz deneyin</button></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="list">
+      <ul class="gets">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Word'de düzenlenebilir:</b> logonuzu, ofis bilgilerinizi ve sözleşme şartlarınızı ekleyin.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Tek formda 5 portföy:</b> adres, ilan no, fiyat, tarih ve saat.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>“Önce sanal turla gezdi mi?” sütunu:</b> hangi yer göstermenin boşa gittiğini görün.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>KVKK bilgilendirme satırı</b> ve imza alanları hazır; PDF'i doğrudan yazdırın.</span></li>
+      </ul>
+      <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span>Emlakçılar bizi Google'da 5,0 puanla değerlendirdi · 114 yorum</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="icerik">
+  <div class="wrap paper-wrap">
+    <div class="paper" role="img" aria-label="Şablonun önizlemesi: ofis logosu alanı, ofis ve ziyaretçi bilgileri, gösterilen portföyler tablosu ve imza alanları">
+      <div class="pp-top"><span class="pp-logo">Ofis logosu</span><b>YER GÖSTERME FORMU</b></div>
+      <div class="pp-h">1. Emlak ofisi ve danışman</div>
+      <div class="pp-row"><span>Ofis unvanı</span><i></i></div><div class="pp-row"><span>Yetki belgesi no</span><i></i></div><div class="pp-row"><span>Danışman</span><i></i></div>
+      <div class="pp-h">2. Ziyaretçi</div>
+      <div class="pp-row"><span>Adı soyadı</span><i></i></div><div class="pp-row"><span>Telefon</span><i></i></div>
+      <div class="pp-h">3. Gösterilen taşınmazlar</div>
+      <div class="pp-tbl"><span class="th">No</span><span class="th">Adres</span><span class="th">İlan no</span><span class="th">Fiyat</span><span class="th">Tarih</span><span class="th">Sanal tur?</span>
+        <span>1</span><span></span><span></span><span></span><span></span><span class="hl">Evet</span><span>2</span><span></span><span></span><span></span><span></span><span>Hayır</span><span>3</span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="pp-h">5. İmzalar</div>
+      <div class="pp-sign"><div>Ziyaretçi</div><div>Emlak danışmanı</div></div>
+    </div>
+    <div>
+      <span class="kicker">Şablonun içinde</span>
+      <h2 class="h2">Tek sayfa, <em class="s">her yer göstermede</em></h2>
+      <div class="feat">
+        <div><span class="n">1</span><div><h3>Ofis ve danışman</h3><p>Ofis unvanı, yetki belgesi numarası ve danışman bilgisi; logonuz için hazır alan.</p></div></div>
+        <div><span class="n">2</span><div><h3>Ziyaretçi ve portföyler</h3><p>Alıcı ya da kiracı adayı ile gösterilen 5 taşınmazın adresi, ilan numarası, fiyatı, tarihi ve saati.</p></div></div>
+        <div><span class="n">3</span><div><h3>Beyan ve imzalar</h3><p>Hizmet bedeli satırını kendi sözleşmenize göre doldurun; ziyaretçi ve danışman imzalasın.</p></div></div>
+      </div>
+      <p class="fine">Şablon örnek amaçlıdır, hukuki tavsiye değildir. Metni hukuk danışmanınızla kendi sözleşmelerinize göre uyarlayın.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="dijital">
+  <div class="wrap">
+    <span class="kicker">Kâğıtsız yapmak isterseniz</span>
+    <h2 class="h2">Aynı form, <em class="s">ziyaretçinin telefonunda</em></h2>
+    <p class="lead"><span class="brand">immoviewer</span> kapalı sanal turunda ziyaretçi, turu açmadan önce adını ve telefonunu bırakır ve ofisinizin yer gösterme formunu kendi telefonundan onaylar. Kayıt hesabınızda saklanır.</p>
+    <div class="cards">
+      <div class="card"><h3>Önce gezer, sonra gelir</h3><p>Alıcı evi önce 360° turda gezer. Kapıya gelen, evi zaten içeriden görmüş ve beğenmiş olur.</p></div>
+      <div class="card"><h3>Kim, ne kadar baktı?</h3><p>Turu kimin, hangi kaynaktan açtığını ve kaç dakika gezdiğini raporda görürsünüz; mülk sahibine somut veri sunarsınız.</p></div>
+      <div class="card"><h3>Her portalda tek link</h3><p>sahibinden.com, emlakjet, WhatsApp, Instagram ve web sitenizde aynı tur açılır. 15 gün ücretsiz deneyebilirsiniz.</p></div>
+    </div>
+    <div class="links">
+      <a href="https://app.immoviewer.com/portal/tour/3118696" target="_blank" rel="noopener">Kapalı tur örneğini açın ↗</a>
+      <a href="https://app.immoviewer.com/portal/tour/2976601" target="_blank" rel="noopener">Örnek bir turu gezin ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sss">
+  <div class="wrap">
+    <span class="kicker">Sık sorulanlar</span>
+    <h2 class="h2">Kısa cevaplar</h2>
+    <div class="faq">
+      <details><summary>Şablon gerçekten ücretsiz mi?</summary><p>Evet. Formu doldurduğunuzda Word ve PDF dosyaları hemen açılır, bir kopyası <span class="nw">e-postanıza</span> gelir. Kredi kartı istemiyoruz.</p></details>
+      <details><summary>Word dosyasını nasıl düzenlerim?</summary><p>Dosyayı Word'de ya da Google Dokümanlar'da açın; “Ofis logosu” alanına logonuzu ekleyin, ofis bilgilerinizi ve hizmet bedeli satırını kendi sözleşmenize göre doldurun.</p></details>
+      <details><summary>Bu form hukuken yeterli mi?</summary><p>Hukuki değerlendirme yapmıyoruz; şablon örnek amaçlıdır. Form metnini ve kullanımını hukuk danışmanınızla belirlemenizi öneririz.</p></details>
+      <details><summary>Dijital yer gösterme formu nedir?</summary><p><span class="brand">immoviewer</span> kapalı turunda ziyaretçi, turu açmadan önce iletişim bilgisini bırakıp ofisinizin formunu telefonundan onaylar. Her pakette vardır.</p></details>
+    </div>
+    <div class="cta-end">
+      <a class="btn btn-primary" href="#form">Şablonu ücretsiz indir <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><span class="brand">immoviewer</span> Türkiye · Türkoğlu İnternet ve Yazılım San. Tic. Ltd. Şti. · Çankaya / Ankara</div>
+    <nav aria-label="Alt bağlantılar">
+      <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK</a>
+      <a href="https://www.immoviewer.tech/yasal?s=cerezler" target="_blank" rel="noopener">Çerez politikası</a>
+      <a href="#" data-cookie-settings>Çerez ayarları</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var api = function (n) { return (window.IV_API_BASE || '/_functions/') + n; };
+  // Başka kaynağa JSON: ön kontrol (CORS preflight) olmasın diye düz metin; sunucu gövdeyi JSON okur
+  var post = function (n, data) { return fetch(api(n), { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(data) }); };
+  var track = function (name, params) { try { if (window.IV_TRACK) window.IV_TRACK(name, params || {}); } catch (e) {} };
+  var HELP = 'Sorun sürerse WhatsApp\'tan yazın: +90 555 554 81 72';
+  var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var phoneOk = function (v) { var d = v.replace(/\D/g, ''); return /^\+?[\d\s().-]+$/.test(v.trim()) && d.length >= 10 && d.length <= 15; };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); };
+  var q = new URLSearchParams(location.search);
+  var utm = {};
+  ['source', 'medium', 'campaign', 'content', 'term'].forEach(function (k) { var v = q.get('utm_' + k); if (v) utm[k] = v.slice(0, 80); });
+
+  function fieldErr(form, name, text) {
+    var el = form.elements[name];
+    var fld = el && el.closest && el.closest('.fld');
+    if (fld) { fld.classList.toggle('err', !!text); var m = $('.msg', fld); if (m) m.textContent = text || ''; }
+    var c = form.querySelector('[data-consent="' + name + '"]');
+    if (c) c.classList.toggle('err', !!text);
+  }
+  function check(form, rules) {
+    var data = {}, first = null;
+    [].forEach.call(form.elements, function (el) { if (el.name) data[el.name] = el.type === 'checkbox' ? el.checked : el.value; });
+    Object.keys(rules).forEach(function (n) { var msg = rules[n](data[n]); fieldErr(form, n, msg); if (msg && !first) first = n; });
+    if (first) { var el = form.elements[first]; if (el && el.focus) el.focus(); return null; }
+    return data;
+  }
+
+  /* ---------- 1. Şablon formu ---------- */
+  var gf = $('#guideForm');
+  var me = {}; // teşekkür adımında deneme / demo formlarını önceden doldurmak için
+  gf.addEventListener('input', function (e) { if (e.target.name) fieldErr(gf, e.target.name, ''); });
+  gf.addEventListener('change', function (e) { if (e.target.name) fieldErr(gf, e.target.name, ''); });
+  gf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = $('#guideMsg');
+    msg.innerHTML = '';
+    var data = check(gf, {
+      name: function (v) { return String(v || '').trim().length < 2 ? 'Ad soyad gerekli' : ''; },
+      email: function (v) { return EMAIL.test(String(v || '').trim()) ? '' : 'Geçerli bir e-posta girin'; },
+      phone: function (v) { return !String(v || '').trim() || phoneOk(String(v)) ? '' : 'Geçerli bir telefon girin (ya da boş bırakın)'; },
+      portfolio: function (v) { return v ? '' : 'Portföy sayınızı seçin'; },
+      camera: function (v) { return v ? '' : 'Kamera durumunu seçin'; },
+      kvkk: function (v) { return v ? '' : 'Onay gerekli'; },
+    });
+    if (!data) return;
+    var btn = $('button[type=submit]', gf);
+    btn.disabled = true;
+    post('guide', {
+      name: data.name, email: data.email, phone: data.phone, portfolio: data.portfolio, camera: data.camera, website: data.website,
+      consentText: gf.kvkk.closest('label').textContent.trim(),
+      marketing: !!data.marketing, marketingText: data.marketing ? gf.marketing.closest('label').textContent.trim() : '',
+      source: 'sablon', utm: utm, page: location.href.slice(0, 200),
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (out) {
+        if (!res.ok) {
+          if (out.fields) Object.keys(out.fields).forEach(function (k) { fieldErr(gf, k, out.fields[k]); });
+          throw new Error(out.error || 'Talep gönderilemedi');
+        }
+        var parts = String(data.name).trim().split(/\s+/);
+        me = { firstName: parts.length > 1 ? parts.slice(0, -1).join(' ') : parts[0], lastName: parts.length > 1 ? parts[parts.length - 1] : '', email: data.email.trim(), phone: data.phone.trim(), camera: data.camera, kvkk: gf.kvkk.closest('label').textContent.trim() };
+        track('generate_lead', { form: 'sablon', page: 'sablon', camera: data.camera, portfolio: data.portfolio });
+        showDone();
+      });
+    }).catch(function (err) {
+      msg.innerHTML = '<div class="form-err">' + esc(err.message || 'Talep gönderilemedi') + '. ' + HELP + '</div>';
+      btn.disabled = false;
+    });
+  });
+
+  function needFields(form) {
+    [].forEach.call(form.querySelectorAll('[data-need]'), function (f) { f.hidden = !!me[f.getAttribute('data-need')]; });
+  }
+  function show(id) {
+    $('#nextTrial').hidden = id !== 'nextTrial';
+    $('#nextDemo').hidden = id !== 'nextDemo';
+    if (id === 'nextDemo') startSlots();
+  }
+  function showDone() {
+    gf.hidden = true;
+    $('#guideDone').hidden = false;
+    needFields($('#trialForm'));
+    needFields($('#bookForm'));
+    show(me.camera === 'var' ? 'nextTrial' : 'nextDemo');
+    var box = $('#guideBox');
+    if (box.getBoundingClientRect().top < 0 || box.getBoundingClientRect().top > window.innerHeight * .6) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-show]');
+    if (b) show(b.getAttribute('data-show'));
+    var d = e.target.closest && e.target.closest('#dlDocx, #dlPdf');
+    if (d) track('file_download', { file: d.id === 'dlDocx' ? 'docx' : 'pdf', page: 'sablon' });
+  });
+
+  /* ---------- 2a. 15 günlük deneme (bilinen bilgilerle tek tık) ---------- */
+  var tf = $('#trialForm');
+  tf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = $('#trialMsg');
+    msg.innerHTML = '';
+    var lastName = me.lastName || tf.lastName.value.trim();
+    var phone = me.phone || tf.phone.value.trim();
+    fieldErr(tf, 'lastName', lastName.length < 2 ? 'Soyad gerekli' : '');
+    fieldErr(tf, 'phone', phoneOk(phone) ? '' : 'Geçerli bir telefon girin');
+    if (lastName.length < 2 || !phoneOk(phone)) return;
+    var btn = $('button[type=submit]', tf);
+    btn.disabled = true;
+    post('trial', { firstName: me.firstName, lastName: lastName, email: me.email, phone: phone, company: '', lang: 'tr', consentText: me.kvkk }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (out) {
+        if (!res.ok) throw new Error(out.error || 'Talep gönderilemedi');
+        tf.innerHTML = '<div class="form-ok">' + (out.status === 'exists'
+          ? 'Bu e-posta veya telefonla daha önce deneme talebinde bulunulmuş. E-postanızı kontrol edin ya da bize WhatsApp\'tan yazın.'
+          : '<b>Neredeyse tamam!</b> E-postanıza gelen onay bağlantısına tıklayın; test hesabınız açılsın ve giriş bilgileriniz gelsin.') + '</div>';
+        if (out.status !== 'exists') track('sign_up', { method: 'trial', page: 'sablon' });
+      });
+    }).catch(function (err) {
+      msg.innerHTML = '<div class="form-err">' + esc(err.message) + '. ' + HELP + '</div>';
+      btn.disabled = false;
+    });
+  });
+
+  /* ---------- 2b. 15 dakikalık demo (Google Takvim; boş saatleri sunucu hesaplar) ---------- */
+  var SURE = 15;
+  var book = { days: [], day: null, slot: null, loading: false, started: false };
+  var ist = function (iso, o) { o = o || {}; o.timeZone = 'Europe/Istanbul'; return new Date(iso).toLocaleString('tr-TR', o); };
+  var daysEl = $('#bookDays'), timesEl = $('#bookTimes'), bf = $('#bookForm');
+  var offline = function (text) {
+    $('#bookPick').innerHTML = '<p class="wait">' + text + '</p><p style="margin-top:12px"><a class="btn btn-ghost" href="https://wa.me/905555548172?text=Merhaba%2C%2015%20dakikal%C4%B1k%20demo%20i%C3%A7in%20uygun%20bir%20saat%20ayarlamak%20istiyorum." target="_blank" rel="noopener">WhatsApp\'tan saat ayarlayın</a></p>';
+  };
+  function renderDays() {
+    daysEl.innerHTML = book.days.map(function (d, i) {
+      var iso = d.slots[0].start;
+      return '<button type="button" data-i="' + i + '" aria-pressed="' + (d === book.day) + '"><small>' + ist(iso, { weekday: 'short' }) + '</small><b>' + ist(iso, { day: 'numeric' }) + '</b><small>' + ist(iso, { month: 'short' }) + '</small></button>';
+    }).join('');
+  }
+  function renderTimes() {
+    timesEl.innerHTML = book.day ? book.day.slots.map(function (s, i) { return '<button type="button" data-i="' + i + '">' + s.time + '</button>'; }).join('') : '';
+  }
+  function pickDay(d) { book.day = d; renderDays(); renderTimes(); }
+  function loadSlots(keepDate) {
+    if (book.loading) return;
+    book.loading = true;
+    return fetch(api('demoSlots') + '?sure=' + SURE, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.configured) { offline('Çevrim içi ajanda şu an kapalı. WhatsApp\'tan yazın, saati birlikte belirleyelim.'); return; }
+      book.days = j.days || [];
+      if (!book.days.length) { daysEl.innerHTML = '<span class="wait">Önümüzdeki günlerde boş saat kalmadı.</span>'; timesEl.innerHTML = ''; return; }
+      pickDay(book.days.filter(function (d) { return d.date === keepDate; })[0] || book.days[0]);
+    }).catch(function () { offline('Boş saatler yüklenemedi.'); }).then(function () { book.loading = false; });
+  }
+  function startSlots() { if (!book.started) { book.started = true; loadSlots(); } }
+  daysEl.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) pickDay(book.days[+b.getAttribute('data-i')]); });
+  timesEl.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    book.slot = book.day.slots[+b.getAttribute('data-i')];
+    $('#bookPicked').textContent = ist(book.slot.start, { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + book.slot.time;
+    $('#bookPick').hidden = true;
+    bf.hidden = false;
+    bf.company.focus();
+  });
+  $('#bookChange').addEventListener('click', function () { bf.hidden = true; $('#bookPick').hidden = false; });
+  bf.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var msg = $('#bookMsg');
+    msg.innerHTML = '';
+    var company = bf.company.value.trim();
+    var lastName = me.lastName || bf.lastName.value.trim();
+    var phone = me.phone || bf.phone.value.trim();
+    fieldErr(bf, 'company', company.length < 2 ? 'Ofis adı gerekli' : '');
+    fieldErr(bf, 'lastName', lastName.length < 2 ? 'Soyad gerekli' : '');
+    fieldErr(bf, 'phone', phoneOk(phone) ? '' : 'Geçerli bir telefon girin');
+    if (company.length < 2 || lastName.length < 2 || !phoneOk(phone)) return;
+    var btn = $('button[type=submit]', bf);
+    btn.disabled = true;
+    post('demoBook', {
+      firstName: me.firstName, lastName: lastName, company: company, email: me.email, phone: phone,
+      message: 'Kaynak: ücretsiz yer gösterme formu şablonu · 360° kamera: ' + ({ var: 'var', yok: 'yok', dusunuyorum: 'almayı düşünüyor' }[me.camera] || '-'),
+      start: book.slot.start, sure: SURE, lang: 'tr',
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (j) {
+        if (res.status === 409) {
+          msg.innerHTML = '<div class="form-err">Bu saat az önce doldu; lütfen başka bir saat seçin.</div>';
+          bf.hidden = true; $('#bookPick').hidden = false;
+          return loadSlots(book.day && book.day.date);
+        }
+        if (!res.ok || !j.ok) throw new Error('Randevu oluşturulamadı.');
+        bf.hidden = true;
+        $('#toTrial').hidden = true;
+        $('#bookDoneWhen').textContent = ist(j.booking.start, { weekday: 'long', day: 'numeric', month: 'long' }) + ' · ' + ist(j.booking.start, { hour: '2-digit', minute: '2-digit', hour12: false });
+        $('#bookDone').hidden = false;
+        track('generate_lead', { form: 'demo', page: 'sablon' });
+      });
+    }).catch(function (e) {
+      msg.innerHTML = '<div class="form-err">' + esc(e.message) + ' ' + HELP + '</div>';
+    }).then(function () { btn.disabled = false; });
+  });
+})();
+</script>
+<script>window.IV_API_BASE = "https://www.immoviewer.tech/_functions/";</script>
+<script>
+(function () {
+  // Yükleyicideki dil seçimi için (bu sayfa yalnızca Türkçe)
+  var PAGES = {};
+  function seg() { return ''; }
+  // ---- Çerez onayı ve ölçüm (KVKK: analitik ve reklam çerezleri yalnızca açık izinle) ----
+  // Kimlikler site/olcum.json'dan gelir; hiçbiri yoksa bildirim çıkmaz. Wix'in kendi çerez bildirimi bu tam ekran
+  // sitenin altında kalacağından bildirim burada çizilir. Etiketler (gtag.js, fbevents.js) izin verilince yüklenir;
+  // izin geri alınırsa çerezleri silinir ve sayfa yenilenir. Seçim 12 ay saklanır.
+  var TAGS = {"ga4":"G-ZNKBFM9EZM","ads":"AW-11405439496","meta":"1236375054600385","conv":{"generate_lead":"AW-11405439496/HHhOCMug97odEIjkxL4q","sign_up":"AW-11405439496/CaMCCMig97odEIjkxL4q","purchase":"AW-11405439496/9JonCMWg97odEIjkxL4q"}};
+  var hasA = !!TAGS.ga4, hasM = !!(TAGS.ads || TAGS.meta), CKEY = 'iv-consent';
+  var consent = null, loaded = {}, gtagOn = false, queue = [], seenPath = {};
+  try { consent = JSON.parse(localStorage.getItem(CKEY) || 'null'); } catch (err) {}
+  if (!consent || consent.v !== 1 || !(Date.now() - new Date(consent.t).getTime() < 365 * 864e5)) consent = null;
+  function addScript(src) { var s = document.createElement('script'); s.async = true; s.src = src; (document.head || document.documentElement).appendChild(s); }
+  function gState() { var a = consent && consent.analytics ? 'granted' : 'denied', m = consent && consent.ads ? 'granted' : 'denied'; return { analytics_storage: a, ad_storage: m, ad_user_data: m, ad_personalization: m }; }
+  function useGtag(id) {
+    if (!gtagOn) {
+      gtagOn = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', gState());
+      window.gtag('js', new Date());
+      addScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id));
+    }
+    window.gtag('config', id);
+  }
+  function useMeta(id) {
+    if (!window.fbq) {
+      var n = window.fbq = function () { if (n.callMethod) n.callMethod.apply(n, arguments); else n.queue.push(arguments); };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      addScript('https://connect.facebook.net/en_US/fbevents.js');
+    }
+    window.fbq('init', id);
+    window.fbq('track', 'PageView');
+  }
+  function startTags() {
+    if (!consent) return;
+    if (consent.analytics && TAGS.ga4 && !loaded.ga4) { loaded.ga4 = 1; useGtag(TAGS.ga4); }
+    if (consent.ads && TAGS.ads && !loaded.ads) { loaded.ads = 1; useGtag(TAGS.ads); }
+    if (consent.ads && TAGS.meta && !loaded.meta) { loaded.meta = 1; useMeta(TAGS.meta); }
+  }
+  // İzni olmayan kategorinin çerezleri silinir (geri alınca ve her açılışta: sayfa kapanırken yeniden yazılmış olabilir)
+  function wipeCookies() {
+    var base = location.hostname.replace(/^www\./, '');
+    var a = consent && consent.analytics, m = consent && consent.ads;
+    var re = a && m ? null : a ? /^(_gcl_|_fbp|_fbc)/ : m ? /^(_ga|_gid|_gat)/ : /^(_ga|_gid|_gat|_gcl_|_fbp|_fbc)/;
+    if (!re) return;
+    document.cookie.split(';').forEach(function (c) {
+      var k = c.split('=')[0].trim();
+      if (!re.test(k)) return;
+      ['', '; domain=' + location.hostname, '; domain=.' + base].forEach(function (d) { document.cookie = k + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d; });
+    });
+  }
+  // Dönüşüm olayları (GA4 adları) → GA4, Google Ads dönüşümü (olcum.json'da etiketi varsa), Meta standart olayı.
+  // Ziyaretçi henüz seçim yapmadıysa olay bekletilir; izin verirse gönderilir, reddederse atılır.
+  var META = { sign_up: 'CompleteRegistration', generate_lead: 'Lead', contact: 'Contact', begin_checkout: 'InitiateCheckout', purchase: 'Purchase', subscribe: 'Subscribe' };
+  function track(name, p) {
+    if (!hasA && !hasM) return;
+    if (!consent) { if (queue.length < 30) queue.push([name, p]); return; }
+    var params = {};
+    if (p && typeof p === 'object') Object.keys(p).slice(0, 12).forEach(function (k) {
+      var v = p[k];
+      if (/^[a-z_]{1,40}$/.test(k) && (typeof v === 'number' || typeof v === 'string')) params[k] = typeof v === 'string' ? v.slice(0, 100) : v;
+    });
+    var gt = gtagOn ? window.gtag : null;
+    try { if (gt) gt('event', name, params); } catch (err) {}
+    try {
+      if (gt && consent.ads && TAGS.ads && TAGS.conv[name]) gt('event', 'conversion', { send_to: TAGS.conv[name], value: params.value, currency: params.currency, transaction_id: params.transaction_id });
+    } catch (err) {}
+    try {
+      if (consent.ads && loaded.meta && META[name]) {
+        var data = params.value ? { value: params.value, currency: params.currency || 'TRY' } : {};
+        if (params.transaction_id) window.fbq('track', META[name], data, { eventID: String(params.transaction_id) });
+        else window.fbq('track', META[name], data);
+      }
+    } catch (err) {}
+  }
+  function save(a, m) {
+    var before = consent;
+    consent = { v: 1, analytics: !!(a && hasA), ads: !!(m && hasM), t: new Date().toISOString() };
+    try { localStorage.setItem(CKEY, JSON.stringify(consent)); } catch (err) {}
+    closeBanner();
+    var revoked = before && ((before.analytics && !consent.analytics) || (before.ads && !consent.ads));
+    if (revoked) {
+      try { if (gtagOn) window.gtag('consent', 'update', gState()); if (loaded.meta) window.fbq('consent', 'revoke'); } catch (err) {}
+      wipeCookies();
+      if (loaded.ga4 || loaded.ads || loaded.meta) { location.reload(); return; }
+    }
+    if (gtagOn) window.gtag('consent', 'update', gState());
+    startTags();
+    var q = queue; queue = [];
+    if (consent.analytics || consent.ads) q.forEach(function (x) { track(x[0], x[1]); });
+  }
+  var TXT = {
+    tr: ['Çerez tercihleriniz', 'Siteyi geliştirmek ve reklamlarımızın sonuçlarını ölçmek için, izin verirseniz analitik ve reklam çerezleri ({x}) kullanırız. Zorunlu çerezler her zaman açıktır.', 'Çerez politikası', 'Tümünü kabul et', 'Reddet', 'Ayarlar', 'Seçimi kaydet', 'Analitik çerezler', 'Ziyaret sayısı, trafik kaynağı ve form adımları (Google Analytics)', 'Reklam çerezleri', 'Reklam sonuçlarının ölçümü ve yeniden hedefleme ({y})', 'Siteyi geliştirmek için, izin verirseniz analitik çerezler ({x}) kullanırız. Zorunlu çerezler her zaman açıktır.'],
+    ru: ['Настройки cookie', 'С вашего согласия мы используем аналитические и рекламные cookie ({x}), чтобы улучшать сайт и оценивать результаты рекламы. Необходимые cookie включены всегда.', 'Политика cookie', 'Принять все', 'Отклонить', 'Настройки', 'Сохранить выбор', 'Аналитические cookie', 'Посещения, источники трафика и шаги форм (Google Analytics)', 'Рекламные cookie', 'Оценка рекламы и ретаргетинг ({y})', 'С вашего согласия мы используем аналитические cookie ({x}), чтобы улучшать сайт. Необходимые cookie включены всегда.'],
+    uk: ['Налаштування cookie', 'За вашою згодою ми використовуємо аналітичні та рекламні cookie ({x}), щоб покращувати сайт і оцінювати результати реклами. Необхідні cookie увімкнені завжди.', 'Політика cookie', 'Прийняти всі', 'Відхилити', 'Налаштування', 'Зберегти вибір', 'Аналітичні cookie', 'Відвідування, джерела трафіку та кроки форм (Google Analytics)', 'Рекламні cookie', 'Оцінка реклами та ретаргетинг ({y})', 'За вашою згодою ми використовуємо аналітичні cookie ({x}), щоб покращувати сайт. Необхідні cookie увімкнені завжди.'],
+    ar: ['تفضيلات ملفات الارتباط', 'بموافقتك نستخدم ملفات ارتباط تحليلية وإعلانية ({x}) لتحسين الموقع وقياس نتائج إعلاناتنا. ملفات الارتباط الضرورية مفعّلة دائماً.', 'سياسة ملفات الارتباط', 'قبول الكل', 'رفض', 'الإعدادات', 'حفظ الاختيار', 'ملفات الارتباط التحليلية', 'عدد الزيارات ومصادر الزيارات وخطوات النماذج (Google Analytics)', 'ملفات الارتباط الإعلانية', 'قياس نتائج الإعلانات وإعادة الاستهداف ({y})', 'بموافقتك نستخدم ملفات ارتباط تحليلية ({x}) لتحسين الموقع. ملفات الارتباط الضرورية مفعّلة دائماً.']
+  };
+  var bannerWanted = false;
+  function closeBanner() { bannerWanted = false; var b = document.getElementById('iv-consent'); if (b) b.remove(); }
+  function openBanner(details) {
+    if (!hasA && !hasM) return;
+    bannerWanted = true;
+    var old = document.getElementById('iv-consent');
+    if (old) old.remove();
+    var lang = { ru: 'ru', uk: 'uk', ar: 'ar' }[PAGES[seg(0)]] || 'tr', t = TXT[lang];
+    var adNames = [TAGS.ads ? 'Google Ads' : '', TAGS.meta ? 'Meta' : ''].filter(Boolean).join(', ');
+    var allNames = [hasA ? 'Google Analytics' : '', adNames].filter(Boolean).join(', ');
+    var intro = (hasM ? t[1] : t[11]).replace('{x}', allNames), adHelp = t[10].replace('{y}', adNames);
+    var b = document.createElement('div');
+    b.id = 'iv-consent';
+    b.setAttribute('role', 'region');
+    b.setAttribute('aria-label', t[0]);
+    b.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    b.setAttribute('lang', lang);
+    var row = function (key, on, title, help) { return '<label class="ivc-opt"><input type="checkbox" data-k="' + key + '"' + (on ? ' checked' : '') + '><span><b>' + title + '</b><small>' + help + '</small></span></label>'; };
+    b.innerHTML = '<p class="ivc-t">' + t[0] + '</p><p class="ivc-p">' + intro + ' <a href="https://www.immoviewer.tech/yasal?s=cerezler" target="_blank" rel="noopener">' + t[2] + '</a></p>' +
+      '<div class="ivc-set"' + (details ? '' : ' hidden') + '>' + (hasA ? row('a', consent && consent.analytics, t[7], t[8]) : '') + (hasM ? row('m', consent && consent.ads, t[9], adHelp) : '') + '</div>' +
+      '<div class="ivc-btns"><button type="button" data-c="no">' + t[4] + '</button><button type="button" data-c="set"' + (details ? ' hidden' : '') + '>' + t[5] + '</button><button type="button" data-c="save"' + (details ? '' : ' hidden') + '>' + t[6] + '</button><button type="button" data-c="ok">' + t[3] + '</button></div>';
+    b.addEventListener('click', function (e) {
+      var c = e.target.closest && e.target.closest('button[data-c]');
+      if (!c) return;
+      var k = c.getAttribute('data-c');
+      if (k === 'ok') save(true, true);
+      else if (k === 'no') save(false, false);
+      else if (k === 'set') { b.querySelector('.ivc-set').hidden = false; c.hidden = true; b.querySelector('[data-c=save]').hidden = false; }
+      else if (k === 'save') { var ia = b.querySelector('[data-k=a]'), im = b.querySelector('[data-k=m]'); save(ia && ia.checked, im && im.checked); }
+    });
+    (document.body || document.documentElement).appendChild(b);
+  }
+  if (consent) wipeCookies();
+  startTags();
+  if (!consent) openBanner(false);
+  // Sayfadaki dönüşüm olayları (sign_up, generate_lead) ve iletişim tıklamaları
+  window.IV_TRACK = track;
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('a[href]');
+    if (!el) return;
+    if (el.hasAttribute('data-cookie-settings')) { e.preventDefault(); openBanner(true); return; }
+    var h = el.getAttribute('href');
+    if (/^https:\/\/wa\.me\//.test(h)) track('contact', { method: 'whatsapp', page: 'sablon' });
+    else if (/^tel:/.test(h)) track('contact', { method: 'phone', page: 'sablon' });
+    else if (/^mailto:/.test(h)) track('contact', { method: 'email', page: 'sablon' });
+  }, true);
+})();
+</script>
+</body>
+</html>
