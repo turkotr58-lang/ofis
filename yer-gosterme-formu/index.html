@@ -14,28 +14,30 @@
 <meta property="og:url" content="https://ofis.immoviewer.tech/yer-gosterme-formu/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!-- ofis.immoviewer.tech/yer-gosterme-formu/ — site/scripts/build-ofis.js ile üretildi (kaynak: site/public/yer-gosterme-formu.html). Elle düzenlemeyin. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--navy-900:#0B1020;--navy-800:#111831;--navy:#181F33;--blue:#156CFB;--blue-600:#0F5BD9;--blue-300:#6FA8FF;--blue-100:#E7F0FF;--mint:#22C99A;--amber:#FFB547;--ink:#0E1424;--ink-2:#3B4459;--muted:#6B7488;--line:#E4E9F2;--bg-soft:#F4F7FC;--on-dark:#F3F6FC;--on-dark-2:rgba(243,246,252,.74);--on-dark-3:rgba(243,246,252,.5);--line-dark:rgba(243,246,252,.12);--wa:#25D366;--r:18px;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
+:root{--navy-900:#0B1020;--navy-800:#111831;--navy:#181F33;--blue:#156CFB;--blue-600:#0F5BD9;--blue-300:#6FA8FF;--blue-100:#E7F0FF;--mint:#22C99A;--amber:#FFB547;--ink:#0E1424;--ink-2:#3B4459;--muted:#616A7E;--line:#E4E9F2;--bg-soft:#F4F7FC;--on-dark:#F3F6FC;--on-dark-2:rgba(243,246,252,.74);--on-dark-3:rgba(243,246,252,.5);--line-dark:rgba(243,246,252,.12);--wa:#25D366;--r:18px;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 img,svg{display:block;max-width:100%}
-a{color:var(--blue)}
+a{color:var(--blue-600)}
 h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
 p{margin:0}
-em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
 .brand{text-transform:none}
 .nw{white-space:nowrap}
 .wrap{width:min(1160px,100% - 40px);margin:0 auto}
-.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.kicker{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-bottom:12px}
 .h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-top:10px}
 .lead{font-size:18px;color:var(--ink-2);margin-top:14px;max-width:680px}
 .sec{padding:clamp(56px,8vw,92px) 0}
 .soft{background:var(--bg-soft)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid transparent;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,border-color .2s;white-space:nowrap}
 .btn:active{transform:translateY(1px)}
-.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 30px -12px var(--blue)}
+.btn-primary{background:var(--blue);color:#fff}
 .btn-primary:hover{background:var(--blue-600)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:#CFD7E6}
 .btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
@@ -51,18 +53,18 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 .logo{display:flex;align-items:center;gap:10px;color:var(--on-dark);font-weight:600;font-size:14px}
 .logo img{width:128px;height:auto}
 .logo span{padding-left:10px;border-left:1px solid var(--line-dark);color:var(--on-dark-2)}
-.hdr .tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);border:1px solid rgba(34,201,154,.4);border-radius:999px;padding:6px 12px}
+.hdr .tag{font-size:13px;font-weight:600;color:var(--mint);border:1px solid rgba(34,201,154,.4);border-radius:999px;padding:6px 12px}
 
 /* giriş: solda ne alacağı, sağda form */
-.hero{position:relative;background:radial-gradient(900px 480px at 90% 0%,rgba(21,108,251,.28),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(34,201,154,.10),transparent 60%),var(--navy-900);color:var(--on-dark);padding:116px 0 72px}
+.hero{position:relative;background:var(--navy-900);color:var(--on-dark);padding:116px 0 72px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"copy form" "list form";gap:10px 56px;align-items:start}
 .copy{grid-area:copy}
 .list{grid-area:list}
 .formcol{grid-area:form}
 .hero-grid>*{min-width:0} /* gün şeridi (yatay kaydırma) sütunu genişletmesin */
-.hero .kicker{color:var(--blue-300)}
+.hero .kicker{color:rgba(243,246,252,.74)}
 .hero h1{font-size:clamp(32px,4.8vw,54px);font-weight:800;margin-top:14px}
-.hero h1 em{color:var(--blue-300)}
+
 .hero .lead{color:var(--on-dark-2);font-size:clamp(17px,1.5vw,19px);margin-top:18px}
 .gets{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px}
 .gets li{display:flex;gap:12px;align-items:flex-start;color:var(--on-dark-2);font-size:15.5px}
@@ -87,7 +89,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:var(--ink-2);cursor:pointer}
 .consent input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:var(--blue)}
 .consent.err{color:#C62F35}
-.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.hp{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);border:0;opacity:0;pointer-events:none}
 .form .btn,.done .btn{width:100%;white-space:normal;text-align:center;line-height:1.25;padding-top:12px;padding-bottom:12px}
 .small{font-size:13px;color:var(--muted);text-align:center}
 .small a{color:inherit}
@@ -139,7 +141,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 .pp-sign div{border:1px solid #B8C2D6;padding:6px;height:44px;font-weight:700;color:var(--navy)}
 .feat{display:grid;gap:18px;margin-top:26px}
 .feat div{display:flex;gap:14px}
-.feat .n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue-100);color:var(--blue);font-weight:800}
+.feat .n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue-100);color:var(--blue-600);font-weight:800}
 .feat h3{font-size:17px;margin-bottom:4px}
 .feat p{color:var(--ink-2);font-size:15px}
 
@@ -183,6 +185,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
   .two,.done .dl{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+em.s{font:inherit;color:inherit;letter-spacing:inherit}
 </style>
 <style>#iv-consent{position:fixed;z-index:2147483647;left:16px;bottom:16px;width:min(440px,calc(100vw - 32px));box-sizing:border-box;padding:18px;border-radius:18px;background:#181F33;color:#F3F6FC;border:1px solid rgba(243,246,252,.14);box-shadow:0 30px 80px -20px rgba(0,0,0,.6);font:14px/1.55 Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;text-align:start;visibility:visible!important}#iv-consent *{box-sizing:border-box}#iv-consent[dir=rtl]{left:auto;right:16px}#iv-consent p{margin:0 0 10px;font:inherit;color:inherit}#iv-consent .ivc-t{font-weight:700;font-size:15px}#iv-consent .ivc-p{color:rgba(243,246,252,.78)}#iv-consent a{color:#8DB8FF;text-decoration:underline}#iv-consent .ivc-set{display:grid;gap:8px;margin:2px 0 12px}#iv-consent [hidden]{display:none!important}#iv-consent .ivc-opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:rgba(243,246,252,.06);cursor:pointer;margin:0}#iv-consent .ivc-opt input{margin:3px 0 0;width:16px;height:16px;flex:none;accent-color:#156CFB}#iv-consent .ivc-opt b{display:block;font-weight:600}#iv-consent .ivc-opt small{display:block;color:rgba(243,246,252,.65);font-size:12.5px;line-height:1.45}#iv-consent .ivc-btns{display:flex;flex-wrap:wrap;gap:8px}#iv-consent button{flex:1 1 auto;min-height:42px;margin:0;padding:0 16px;border-radius:999px;border:1px solid rgba(243,246,252,.3);background:transparent;color:#F3F6FC;font-family:inherit;font-size:14px;font-weight:600;line-height:1;cursor:pointer}#iv-consent button[data-c=ok],#iv-consent button[data-c=no],#iv-consent button[data-c=save]{background:#F3F6FC;border-color:#F3F6FC;color:#0E1424}#iv-consent button:focus-visible{outline:2px solid #8DB8FF;outline-offset:2px}</style>
 </head>
@@ -199,7 +202,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="copy">
-      <span class="kicker">Emlak ofisleri için · Word + PDF</span>
+      <span class="kicker">Emlak ofisleri için, Word ve PDF</span>
       <h1>Yer gösterme formu şablonu, <em class="s">ücretsiz indirin</em></h1>
       <p class="lead">Ofisinize hazır, düzenlenebilir tek sayfalık form: ofis ve danışman bilgisi, ziyaretçi, gösterilen portföyler ve imza alanları. Logonuzu ekleyin, bugün kullanmaya başlayın.</p>
     </div>
@@ -228,7 +231,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
           <label class="consent" data-consent="kvkk"><input type="checkbox" name="kvkk"><span>Kişisel verilerimin <a href="https://www.immoviewer.tech/yasal?s=kvkk" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a> kapsamında işlenmesini onaylıyorum.*</span></label>
           <label class="consent"><input type="checkbox" name="marketing"><span>Yer gösterme ve sanal tur üzerine kısa ipuçları içeren tanıtım <span class="nw">e-postaları</span> (4 <span class="nw">e-posta</span>) almak istiyorum; dilediğim an tek tıkla çıkabilirim. (İsteğe bağlı)</span></label>
           <div id="guideMsg" aria-live="polite"></div>
-          <button class="btn btn-primary" type="submit">Şablonu ücretsiz indir <span class="arrow">→</span></button>
+          <button class="btn btn-primary" type="submit">Şablonu ücretsiz indir</button>
           <p class="small">Word + PDF · Kredi kartı yok · Bilgileriniz üçüncü kişilerle paylaşılmaz.</p>
         </form>
 
@@ -250,7 +253,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
               <div class="fld" data-need="lastName" hidden><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad"><div class="msg"></div></div>
               <div class="fld" data-need="phone" hidden><input name="phone" type="tel" placeholder="Cep telefonu*" autocomplete="tel" aria-label="Cep telefonu"><div class="msg"></div></div>
               <div id="trialMsg" aria-live="polite"></div>
-              <button class="btn btn-primary" type="submit">15 günlük test hesabımı oluştur <span class="arrow">→</span></button>
+              <button class="btn btn-primary" type="submit">15 günlük test hesabımı oluştur</button>
             </form>
             <span class="switch">Önce görmek mi istersiniz? <button type="button" class="linkbtn" data-show="nextDemo">15 dakikalık demo ayarlayın</button></span>
           </div>
@@ -270,7 +273,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
               <div class="fld" data-need="lastName" hidden><input name="lastName" placeholder="Soyad*" autocomplete="family-name" aria-label="Soyad"><div class="msg"></div></div>
               <div class="fld" data-need="phone" hidden><input name="phone" type="tel" placeholder="Telefon*" autocomplete="tel" aria-label="Telefon"><div class="msg"></div></div>
               <div id="bookMsg" aria-live="polite"></div>
-              <button class="btn btn-primary" type="submit">Randevuyu onayla <span class="arrow">→</span></button>
+              <button class="btn btn-primary" type="submit">Randevuyu onayla</button>
             </form>
             <div id="bookDone" hidden>
               <div class="form-ok"><b>Randevunuz onaylandı:</b> <span id="bookDoneWhen"></span>. Google Meet bağlantısı ve takvim daveti <span class="nw">e-postanıza</span> geldi.</div>
@@ -308,7 +311,6 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
       <div class="pp-sign"><div>Ziyaretçi</div><div>Emlak danışmanı</div></div>
     </div>
     <div>
-      <span class="kicker">Şablonun içinde</span>
       <h2 class="h2">Tek sayfa, <em class="s">her yer göstermede</em></h2>
       <div class="feat">
         <div><span class="n">1</span><div><h3>Ofis ve danışman</h3><p>Ofis unvanı, yetki belgesi numarası ve danışman bilgisi; logonuz için hazır alan.</p></div></div>
@@ -322,7 +324,6 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 
 <section class="sec soft" id="dijital">
   <div class="wrap">
-    <span class="kicker">Kâğıtsız yapmak isterseniz</span>
     <h2 class="h2">Aynı form, <em class="s">ziyaretçinin telefonunda</em></h2>
     <p class="lead"><span class="brand">immoviewer</span> kapalı sanal turunda ziyaretçi, turu açmadan önce adını ve telefonunu bırakır ve ofisinizin yer gösterme formunu kendi telefonundan onaylar. Kayıt hesabınızda saklanır.</p>
     <div class="cards">
@@ -339,7 +340,6 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
 
 <section class="sec" id="sss">
   <div class="wrap">
-    <span class="kicker">Sık sorulanlar</span>
     <h2 class="h2">Kısa cevaplar</h2>
     <div class="faq">
       <details><summary>Şablon gerçekten ücretsiz mi?</summary><p>Evet. Formu doldurduğunuzda Word ve PDF dosyaları hemen açılır, bir kopyası <span class="nw">e-postanıza</span> gelir. Kredi kartı istemiyoruz.</p></details>
@@ -348,7 +348,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0
       <details><summary>Dijital yer gösterme formu nedir?</summary><p><span class="brand">immoviewer</span> kapalı turunda ziyaretçi, turu açmadan önce iletişim bilgisini bırakıp ofisinizin formunu telefonundan onaylar. Her pakette vardır.</p></details>
     </div>
     <div class="cta-end">
-      <a class="btn btn-primary" href="#form">Şablonu ücretsiz indir <span class="arrow">→</span></a>
+      <a class="btn btn-primary" href="#form">Şablonu ücretsiz indir</a>
     </div>
   </div>
 </section>
